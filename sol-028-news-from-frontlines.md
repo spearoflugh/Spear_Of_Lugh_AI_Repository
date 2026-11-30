@@ -16,6 +16,21 @@
     <prerequisite>sol-006</prerequisite>
     <related_to>sol-014</related_to>
     <related_to>sol-029</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a060</related_to>
+    <related_to>sol-a074</related_to>
+    <related_to>sol-a111</related_to>
+    <related_to>sol-a124</related_to>
+    <related_to>sol-a131</related_to>
+    <links_to>sol-002</links_to>
+    <links_to>sol-006</links_to>
+    <linked_from>sol-014</linked_from>
+    <linked_from>sol-023</linked_from>
+    <linked_from>sol-029</linked_from>
+    <linked_from>sol-051</linked_from>
+    <linked_from>sol-a111</linked_from>
+    <linked_from>sol-a124</linked_from>
+    <linked_from>sol-a131</linked_from>
   </relations>
 
   <key_concepts>
@@ -60,7 +75,7 @@ The idea of a front line is a modern invention. It is linked to the technologica
 
 This post is about the future of war after the topological revolution. I already posted about a new strategic idea that appears to take shape : percolation
 
-[Linked post: Percolation - A New Model for Disruption for Digital Cultures]
+[Linked post: Percolation - A New Model for Disruption for Digital Cultures → sol-006]
 
 Here I am going to analyze further the implications of the new technologies have to the art of war.
 

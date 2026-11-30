@@ -19,6 +19,12 @@
     <related_to>sol-024b</related_to>
     <related_to>sol-034</related_to>
     <related_to>sol-018</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a035</related_to>
+    <related_to>sol-a037</related_to>
+    <related_to>sol-a097</related_to>
+    <links_to>sol-a041</links_to>
+    <linked_from>sol-a097</linked_from>
   </relations>
 
   <key_concepts>
@@ -98,7 +104,7 @@ But there was a direct way to see how generative AIs have a warped sense of real
 
 Now remind that you can see on an image produced by generative AI is a very good tool to have an intuitive sense of what happens in the space of discourse. Indeed our global conversation is held on social media and shaped by AIs.
 
-[Linked post: The Social Media Mental Landscape]
+[Linked post: The Social Media Mental Landscape → sol-a041]
 
 From a statistical point of view the importance comes more from numbers rather than by intensity. The “yes” when you are getting married has not the same intensity than the “yes” when when you click on cookie policies.  Of course the very technology of “attention” at the root of the tranformers technology is an attempt at tackling with this issue. But most of the glitches in the matrix of generative AIs come from this original sin. You can’t outpatch this issue. It is going to resurface everywhere. I think that this is the source of this *uncanny valley* effect. The erasure of will always produce a smooth probability distribution. You never bathe in the same river twice  was this Heraclitus remark. Life is strictly more than repeated throws of dice.
 

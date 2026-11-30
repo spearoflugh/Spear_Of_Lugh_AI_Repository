@@ -21,6 +21,9 @@
     <related_to>sol-043</related_to>
     <sequel>sol-056</sequel>
     <sequel>sol-057</sequel>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a130</related_to>
+    <links_to>sol-053</links_to>
   </relations>
 
   <key_concepts>
@@ -122,7 +125,7 @@
 
 This piece is a direct follow-up to this post
 
-[Linked post: Game of Domes]
+[Linked post: Game of Domes → sol-053]
 
 and most precisely this reply by . The moat allegory has merit in describing our social media environment. I initially pictured it myself as a dome. But that is the view from the top: the powers that be are using digital technologies as a dome protecting them from the swarms of cheap but devastating drones—i.e., comments from the plebeians. The moat is the view from the ground. It is what is experienced by the average social media user in 2026.
 

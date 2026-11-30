@@ -25,6 +25,17 @@
     <sequel>sol-055</sequel>
     <sequel>sol-056</sequel>
     <sequel>sol-057</sequel>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a067</related_to>
+    <related_to>sol-a104</related_to>
+    <related_to>sol-a111</related_to>
+    <related_to>sol-a130</related_to>
+    <links_to>sol-014</links_to>
+    <links_to>sol-054b</links_to>
+    <links_to>sol-a111</links_to>
+    <linked_from>sol-057</linked_from>
+    <linked_from>sol-072</linked_from>
+    <linked_from>sol-076</linked_from>
   </relations>
 
   <key_concepts>

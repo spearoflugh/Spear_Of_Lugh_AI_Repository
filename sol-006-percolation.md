@@ -16,6 +16,13 @@
     <related_to>sol-014</related_to>
     <related_to>sol-032</related_to>
     <related_to>sol-040</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a086</related_to>
+    <related_to>sol-a111</related_to>
+    <related_to>sol-a128</related_to>
+    <linked_from>sol-028</linked_from>
+    <linked_from>sol-a111</linked_from>
+    <linked_from>sol-a128</linked_from>
   </relations>
 
   <key_concepts>

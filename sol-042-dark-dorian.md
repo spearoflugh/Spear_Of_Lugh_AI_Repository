@@ -16,6 +16,15 @@
     <related_to>sol-013</related_to>
     <related_to>sol-039</related_to>
     <related_to>sol-016</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a023</related_to>
+    <related_to>sol-a053</related_to>
+    <related_to>sol-a123</related_to>
+    <related_to>sol-a126</related_to>
+    <links_to>sol-000g</links_to>
+    <links_to>sol-000m</links_to>
+    <links_to>sol-a041</links_to>
+    <linked_from>sol-a126</linked_from>
   </relations>
 
   <key_concepts>
@@ -57,7 +66,7 @@ The birth of memes is mysterious. There is this interplay between motivated acto
 
 Few years back I wrote this essay on how social media acted like a dual version of Dorian Gray’s picture:
 
-[Linked post: Dorian Gray's Selfie]
+[Linked post: Dorian Gray's Selfie → sol-000g]
 
 I think that there is more to this than what I was thinking about at the time. The same idea is at play, namely that on social media people chose what they display of their lives, but today it is on steroids. IT, once again, is acting as force multiplier. When I first thought about this connection people were using very light technologies and were way less embedded in the virtual worlds. Mostly it consisted in applying filters on selfies. Either algorithmic filters or personal filters (you publish what you choose to publish). The funny thing was that Twitter was more or less immune to the algorithmic filters: there were no apps to produce interesting tweets. It has proven to be more difficult to produce a very small amount of information than to play with a picture/video that has much more informational weight. It is no longer the case with the rise of GPTs. From text to videos passing by images, generative AI can now produce objects that are very hard to parse : do they correspond to real event ? Have they been produced by humans ? There are still some clues, sometimes, but for how long ?
 

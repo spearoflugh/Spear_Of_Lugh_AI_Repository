@@ -13,6 +13,13 @@
   <relations>
     <related_to>sol-013</related_to>
     <related_to>sol-005</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a063</related_to>
+    <related_to>sol-a072</related_to>
+    <related_to>sol-a122</related_to>
+    <linked_from>sol-051</linked_from>
+    <linked_from>sol-072</linked_from>
+    <linked_from>sol-089</linked_from>
   </relations>
 
   <key_concepts>

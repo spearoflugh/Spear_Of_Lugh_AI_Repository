@@ -18,6 +18,14 @@
     <related_to>sol-039</related_to>
     <related_to>sol-042</related_to>
     <related_to>sol-043</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a074</related_to>
+    <related_to>sol-a097</related_to>
+    <links_to>sol-000m</links_to>
+    <links_to>sol-002</links_to>
+    <links_to>sol-010</links_to>
+    <links_to>sol-a067</links_to>
+    <linked_from>sol-a097</linked_from>
   </relations>
 
   <key_concepts>
@@ -80,7 +88,7 @@
 
 I was listening to a french podcast on the communication aspects of the ongoing Israeli-Palestine war in Gaza, “le Collimateur faire la guerre par les images”, when I was struck by this idea: there is at the same time less and more communication than before. If there is no real surprise on the “more” side, the “less” side is more insidious and maybe more important. I really enjoyed the podcast because it gave me another angle to some ideas on which I am thinking about for months now. We are going through what I call a topological revolution.
 
-[Linked post: The Topological Revolution]
+[Linked post: The Topological Revolution → sol-002]
 
 The idea is that our access to information has changed how we perceived the world in terms of distance. This change is very deep: it touches on what do you perceive as close/far away from you. Before the massification of the new information technologies we had no real choice. Our neighbors were the guys to whom it was possible to speak with. Today anyone on earth can -at least technically it is possible- talk to anyone live. Our geographic understanding of the world has morphed in front of our eyes. My approach to this revolution has been very theoretical and abstract. I wrote about this through many aspects: the fact that changing scales is easy (think pinch and zoom on Google Maps), that the social media landscape topology has strange properties and what can be said with relation to wars with this perspective in mind. What the podcast episode made me noticed is how I focused only on the new things that are possible to do in this digital era. I had completely forgotten/missed that there is a flip side of the coin. Namely that *things could become more distant than they were before*.
 

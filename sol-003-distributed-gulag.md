@@ -14,6 +14,12 @@
     <prerequisite>sol-002</prerequisite>
     <is_foundation_of>sol-004</is_foundation_of>
     <is_foundation_of>fib-008</is_foundation_of>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a083</related_to>
+    <related_to>sol-a090</related_to>
+    <links_to>sol-000h</links_to>
+    <links_to>sol-004</links_to>
+    <linked_from>sol-069</linked_from>
   </relations>
 
   <key_concepts>
@@ -47,7 +53,7 @@
 
 I am giving a course on distributed programming/network programming for engineers. It is hard to know what to say in such courses because the subject is vast: it can go from technical details to very general software architecture design principles.  Moreover I have the feeling that I could talk about some issues for hours that it won’t make its way through the brain of students. There are things that you have to live through to learn and just hearing about theoretical remarks can’t make it (though they can help later to reinterpret everyone’s own experience). Thinking about this course I have found it remarkable how many ideas can help to understand how our society is evolving in front of our eyes. It is similar to the re-foundation of society following the industrial revolution. Just take a look back at how institutions evolved and it is clear that everything started to look like a factory: from school to armies. We are in the midst of a shift that is at least of this scale - in my opinion it is even more profound. We are moving towards a digital society at an accelerated pace. There were two moments where things changed. The first one took place during the course of the 2000’s: everyone eventually had access to internet. The second moment started in the  2010’s, particularly following the introduction of the smartphone: everyone got on the network 24/7. And those are not allegorical terms: everyone means everyone on earth and 24/7 really means at any time of the day or night (with repercussions on sleep etc.). More than just having access to computing power and information, it is the network effect that acted the most on the society. Just like factories required a lot of manpower, and symmetrically freed manpower from agriculture through mechanization, led to development of cities, large condos complex etc. The same thing is occurring with the *distributization* of the world: moving towards a society that is more distributed by the day. I already wrote about that in this post:
 
-[Linked post: The Disablers]
+[Linked post: The Disablers → sol-004]
 
 Here I am going to address how some concepts from the distributed system field can be of help to better understand the transformation of our society.
 

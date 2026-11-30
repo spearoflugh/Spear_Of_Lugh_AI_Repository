@@ -19,6 +19,11 @@
     <related_to>sol-018</related_to>
     <related_to>sol-031</related_to>
     <related_to>sol-039</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a066</related_to>
+    <related_to>sol-a122</related_to>
+    <links_to>sol-a041</links_to>
+    <linked_from>sol-a066</linked_from>
   </relations>
 
   <key_concepts>
@@ -76,7 +81,7 @@
 
 This post is a follow up to this earlier post:
 
-[Linked post: The Social Media Mental Landscape]
+[Linked post: The Social Media Mental Landscape → sol-a041]
 
 I was raised in a family of physicians. Both my parents are physicians as well as other members of my close relatives. I was constantly reading medical literature since I was able to read. One of the thing that stroke me was this image of how the relative parts of our body are mapped to the brain. This is called the proprioception,m. If we draw a picture of a human such that body parts have a size that are proportionate with how much of the brain they use, we obtain something like that:
 

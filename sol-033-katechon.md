@@ -19,6 +19,12 @@
     <related_to>sol-006</related_to>
     <related_to>sol-021</related_to>
     <related_to>sol-035</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a025</related_to>
+    <related_to>sol-a118</related_to>
+    <links_to>sol-a118</links_to>
+    <linked_from>sol-072</linked_from>
+    <linked_from>sol-090</linked_from>
   </relations>
 
   <key_concepts>
@@ -60,7 +66,7 @@
 
 This post is a direct iteration on "Leibniz’s Nightmare." While it can be read as a standalone piece, the context is significant and non-trivial. Therefore, contrary to my usual practice, I recommend that the motivated reader first examine that prerequisite. (Alternatively, you might ask an AI to provide an executive summary, which would be quite fitting given the subject matter.)
 
-[Linked post: Leibniz's Nightmare]
+[Linked post: Leibniz's Nightmare → sol-a118]
 
 In my previous post I was making the distinction between the concepts of Antéchrist and Antichrist. The distinction being that Anté is the one that comes before (eg John the Baptist) and Anti is the opposite. The subtlety is that for the second coming of Christ there will be both Antés and an Anti. My point was to show that the computer, and the AI, act as an Anté rather than the Anti. This post is about those asbtruse theological considerations and their relation with the development of the new information technologies. It is about adopting a theological lens to understand how our world is transformed by those technologies.
 

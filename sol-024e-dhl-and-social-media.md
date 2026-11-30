@@ -18,6 +18,13 @@
     <related_to>sol-021</related_to>
     <related_to>sol-025</related_to>
     <related_to>sol-039</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a076</related_to>
+    <related_to>sol-a100</related_to>
+    <related_to>sol-a128</related_to>
+    <links_to>sol-000e</links_to>
+    <linked_from>sol-a100</linked_from>
+    <linked_from>sol-a128</linked_from>
   </relations>
 
   <key_concepts>
@@ -99,7 +106,7 @@ A typical account on X has 700 followers. My X account falls in this category. S
 
 My intuition is that an important attribute of conversations  is the range of the DHL tiers in which the participants belong. In
 
-[Linked post: Jacob's Escalator]
+[Linked post: Jacob's Escalator → sol-000e]
 
 I remarked that even if it appears that a conversation is possible from DHL0 to DHL4 it doesn’t work. This was the experiment done by Musk when he acquired Twitter. He thought that '“Vox populi, vox dei” was going to work.
 

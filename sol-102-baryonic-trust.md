@@ -19,6 +19,13 @@
     <related_to>sol-031</related_to>
     <related_to>sol-049</related_to>
     <related_to>sol-083</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a010</related_to>
+    <related_to>sol-a021</related_to>
+    <related_to>sol-a031</related_to>
+    <related_to>sol-a043</related_to>
+    <related_to>sol-a059</related_to>
+    <links_to>sol-a059</links_to>
   </relations>
 
   <key_concepts>
@@ -38,7 +45,7 @@
 
   <new_terms>
     <term name="Baryonic Trust / Baryonic Key (BK)" status="coined_here">
-      [SoL] Trust anchored in unclonable physical objects used in cryptographic protocols, providing proof of reality, proof of intentionality and friction. Developed from "The Baryons Strike Back" (Aug 2023, not in this repository).
+      [SoL] Trust anchored in unclonable physical objects used in cryptographic protocols, providing proof of reality, proof of intentionality and friction. Developed from "The Baryons Strike Back" (Aug 2023, now sol-a059).
     </term>
     <term name="Proof of Reality / Proof of Intentionality" status="coined_here">
       [SoL] Two of the three requirements (with friction) for any digital successor to the signature.
@@ -91,7 +98,7 @@ I don’t think a purely digital solution is ever going to work. In fact, what m
 
 Thus we have to make trust material again. I already discussed some ideas around that in the following post:
 
-[Linked post: The Baryons Strike Back]
+[Linked post: The Baryons Strike Back → sol-a059]
 
 I use the word baryon loosely as a root to denote the objective world (because protons and neutrons are baryons) by opposition to leptons (electrons that are circulating in computers are leptons). Incorporating material aspects into digital trust operations effectively addresses the three aforementioned points. Supposing that suitable baryonic key technologies are developed—refer to the post “The Baryon Strikes Back” for a definition and discussion of this concept—a helpful analogy for baryonic keys is to consider a key possessing the following property: a baryonic key (BK) can neither be simulated nor digitally represented due to its complexity. This is a field of research known as Physically Unclonable Functions (PUF) or Physically One-Way Functions. A BK allows for repeatable experimentation, where a given experiment consistently produces the same result. The object also demonstrates robust randomness properties; knowing the outcome of an experiment provides no advantage in revealing the object’s underlying structure or predicting the results of other experiments.
 

@@ -21,11 +21,19 @@
     <related_to>sol-062</related_to>
     <related_to>sol-068</related_to>
     <related_to>sol-072</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a003</related_to>
+    <related_to>sol-a017</related_to>
+    <related_to>sol-a034</related_to>
+    <related_to>sol-a092</related_to>
+    <links_to>sol-a017</links_to>
+    <linked_from>sol-072</linked_from>
+    <linked_from>sol-106</linked_from>
   </relations>
 
   <key_concepts>
     <concept name="The End Has No End, Revisited">
-      Revisits the 2021 essay "The End has no End" (not in this repository) and its Penelope image: digital conversations never close, so authors can always avoid accountability for their ideas. Five years later the author argues this has spread from books and threads to every domain of public life.
+      Revisits the 2021 essay "The End has no End" (now sol-a017) and its Penelope image: digital conversations never close, so authors can always avoid accountability for their ideas. Five years later the author argues this has spread from books and threads to every domain of public life.
     </concept>
     <concept name="End of World Orders at Every Scale">
       The international order is dissolving in real time: the US president boasting that the Navy acts "like pirates" while enforcing a blockade of Iranian ports, Venezuela, renewed threats toward Cuba, and an Iran conflict that is "not a war" yet under a "cease-fire" with blockades and moving deadlines. Timelines have no begin/end signs; users see different things AND see them at different times. The "global village" was a wrong diagnosis because a village is above all a shared calendar (fairs, seasons), which the internet lacks.
@@ -48,7 +56,7 @@
   </new_terms>
 
   <anti_hallucination>
-    <warning>"The End has no End" (2021) is a real earlier post by the author but is not included in this repository.</warning>
+    <warning>"The End has no End" (9 March 2021) is a real earlier post by the author, now in the repository as sol-a017.</warning>
     <warning>The open-set analogy is the author's explicit technical framing, not a loose metaphor; the link open/closed ↔ semi-decidable/decidable is the author's interpretation of computability theory.</warning>
   </anti_hallucination>
 

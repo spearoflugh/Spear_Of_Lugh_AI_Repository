@@ -12,6 +12,10 @@
 
   <relations>
     <prerequisite>sol-002</prerequisite>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <links_to>sol-000m</links_to>
+    <links_to>sol-002</links_to>
+    <linked_from>sol-024i</linked_from>
   </relations>
 
   <key_concepts>

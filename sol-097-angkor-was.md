@@ -20,6 +20,8 @@
     <related_to>sol-088</related_to>
     <related_to>sol-093</related_to>
     <related_to>sol-098</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <links_to>sol-061</links_to>
   </relations>
 
   <key_concepts>
@@ -66,7 +68,7 @@
 
 Many tech enthusiasts are focused on the Kardashev scale. From the planetary to the omniversal tier, they look at energy consumption to classify civilizations. But energy is only a proxy. The most salient feature of our civilization is actually its speed of transformation. Granted, acceleration requires energy, but it must be directed energy. And boy, in terms of acceleration, we have seen plenty of it over recent months. To put things into perspective, let’s see where we were six months ago:
 
-[Linked post: A Maze Inc.]
+[Linked post: A Maze Inc. → sol-061]
 
 This time, it is Anthropic that is at it. On top of their high-profile activism along the lines of ‘we are dealing with a technology that could kill us all’, they have apparently drafted an AI safety bill for lawmakers. Note how we moved from ‘we propose our manifesto’ to ‘here is the bill to regulate our industry’ as naturally as a caterpillar turns into a butterfly.
 

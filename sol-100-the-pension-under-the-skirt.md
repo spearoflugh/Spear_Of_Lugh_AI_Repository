@@ -20,6 +20,8 @@
     <related_to>sol-056</related_to>
     <related_to>sol-099</related_to>
     <related_to>sol-101</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <links_to>sol-034</links_to>
   </relations>
 
   <key_concepts>
@@ -95,7 +97,7 @@ So it appears that blatant lie is not a by product of a digital society but its 
 
 In order to extract work from the universe one has to have sources of different temperatures. That is a fundamental principle of thermodynamics. I used this idea at a metaphysical level and I believe that what was just described in the previous section is another instantiation of this idea.
 
-[Linked post: The Second Law of Metaphysics]
+[Linked post: The Second Law of Metaphysics → sol-034]
 
 The thesis goes like this: **you cannot extract a narrative from bare facts**. It is a single sentence but it goes deep and needs to be unpacked.
 

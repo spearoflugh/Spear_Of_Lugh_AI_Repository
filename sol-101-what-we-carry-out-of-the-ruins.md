@@ -21,6 +21,14 @@
     <related_to>sol-089</related_to>
     <related_to>sol-097</related_to>
     <related_to>sol-102</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a022</related_to>
+    <related_to>sol-a031</related_to>
+    <related_to>sol-a052</related_to>
+    <related_to>sol-a073</related_to>
+    <related_to>sol-a120</related_to>
+    <related_to>sol-a127</related_to>
+    <links_to>sol-a073</links_to>
   </relations>
 
   <key_concepts>
@@ -28,7 +36,7 @@
       Money is a generalized claim on what others will do for you — meaningful only where trust survives. Trust architectures evolved from Bronze Age metal weights to coinage, maritime insurance and commercial law, Rome's unified market, the Champagne fairs and Venice (bills of exchange, double-entry, banks), the Hanseatic Lex Mercatoria, the Dutch VOC and stock exchange, then the British and US systems. Red lights now: sovereign debt, demographic collapse, the end of the petrodollar (accelerated by the Iran conflict), academic restructuring (OpenAI's math release), distrust of elections.
     </concept>
     <concept name="Four Tiers and Four Complexes">
-      From "Towards a Digital Society Manifesto — Part 1" (Dec 2023, not in this repository): Warriors (act on the physical world; executive), Priests (interpret the world, build meaning; judiciary; financiers, since prices turn reality into ideas), Merchants (sustain material life), Clerks (pure ideas: intellectuals, columnists, gatekeepers). Industrialized as the Military-Industrial Complex, Financial-Industrial Complex, Techno-Industrial Complex and Social Media Complex, with feedback loops (money ↔ power). The TIC leads the transformation (Musk, Altman, Amodei, Thiel; Starlink; Houthis using Claude); the FIC lags.
+      From "Towards a Digital Society Manifesto — Part 1" (Dec 2023, now sol-a073): Warriors (act on the physical world; executive), Priests (interpret the world, build meaning; judiciary; financiers, since prices turn reality into ideas), Merchants (sustain material life), Clerks (pure ideas: intellectuals, columnists, gatekeepers). Industrialized as the Military-Industrial Complex, Financial-Industrial Complex, Techno-Industrial Complex and Social Media Complex, with feedback loops (money ↔ power). The TIC leads the transformation (Musk, Altman, Amodei, Thiel; Starlink; Houthis using Claude); the FIC lags.
     </concept>
     <concept name="Academia Is No Longer Viable">
       Academia, the most visible arm of the SMC and the foundation of the others (transistor, DNA, the neutron to the bomb, DeFi research), fails for two reasons: AI makes papers effortless (abundance clogs the system), and learning itself is shifting ("learn to code" now marginal).
@@ -100,7 +108,7 @@ The natural question is to contemplate what monetary, financial, political, and 
 
 First let us establish a schematic view of “the system.” I base my perspective on how things work on a dualist philosophy that I explained in
 
-[Linked post: Towards a Digital Society Manifesto - Part 1]
+[Linked post: Towards a Digital Society Manifesto - Part 1 → sol-a073]
 
 In this text, I have presented a vision of society divided into four fundamental tiers based on how humans interact across the virtual and physical worlds. It rests on a dualist metaphysics that interprets the world through two primary categories—ideas and objects—and their interactions. In a nutshell:
 

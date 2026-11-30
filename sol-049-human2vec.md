@@ -19,6 +19,11 @@
     <related_to>sol-020</related_to>
     <related_to>sol-021</related_to>
     <related_to>sol-031</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a023</related_to>
+    <related_to>sol-a086</related_to>
+    <links_to>sol-000j</links_to>
+    <links_to>sol-002</links_to>
   </relations>
 
   <key_concepts>
@@ -89,7 +94,7 @@
 
 The REAL ID act passed by congress in 2005 is a sequel of 9/11. It is a federal law aimed at establishing minimum security standards of state-issued IDs. It came back, or not, to the news cycle recently. Starting last may the 7th 2025, a REAL ID-compliant ID (or an alternative like a US passport) is required for domestic air travel and entry to certain federal facilities like nuclear power plants. Ironically it was the exact example that I used in my previous post about ABC :
 
-[Linked post: ABC - Authorization Based Citizenship]
+[Linked post: ABC - Authorization Based Citizenship → sol-000j]
 
 The direct quote is
 

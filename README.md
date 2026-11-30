@@ -1,7 +1,19 @@
-# Spear of Lugh — AI Source Repository (v16)
+# Spear of Lugh — AI Source Repository (v18)
 
 Sources from [The Spear of Lugh](https://spearoflugh.substack.com/) structured for LLM context building.
 
+> **V18 — 2026-11-30. The complete Substack.** All 132 remaining published posts (March 2020 – March 2026)
+> are integrated as archive files sol-a001 → sol-a132, numbered chronologically, verbatim, each with metadata
+> (key concepts, coined terms, relations, fact-check). Hyperlinks between posts are now explicit relations
+> (`links_to` / `linked_from`) in every file. The lexicon adds the archive's terms and corrects several genealogies
+> (e.g. the four tiers come from sol-a073, Dec 2023; baryonic keys from sol-a059, Aug 2023; orbital kinetic
+> bombardment from sol-a094, Nov 2024). The repository now covers every published post of the Substack.
+>
+> **V17 — 2026-11-30.** 4 new articles (sol-103 → sol-106, 12–28 Nov 2026), each fact-checked; the 145 existing
+> articles re-audited against the Substack export of 30 Nov 2026 (dates and texts unchanged); repository defects fixed
+> (incomplete chronological index, misplaced closing tags in the lexicon and thematic map, seven truncated role
+> descriptions). Note: Jensen Huang, whose ouster sol-104 discusses, was reinstated as Nvidia CEO on 23 Nov 2026.
+>
 > **V16 — 2026-11-10.** 40 new articles (sol-063 → sol-102, 5 May – 4 Nov 2026) and a full verification pass on
 > the 105 existing articles: every date checked against the author's Substack export, every content block replaced
 > by the **verbatim** post text, real-world claims fact-checked by web search. Read **sol-000-fact-check-log**
@@ -33,6 +45,7 @@ and the fitness of every institution built for the written era.
 ```
 sol-000-*.md    Reference files (lexicon, maps, logic)
 sol-000b-*.md   Pre-foundational articles (2020-2024, philosophical roots)
+sol-aNNN-*.md   Archive files (V18): every other published post, numbered chronologically (sol-a001 = March 2020)
 sol-001-*.md    Article #1 in recommended reading order
 sol-002-*.md    Article #2
 ...
@@ -48,7 +61,7 @@ No directory hierarchy — flat structure optimized for LLM context injection.
 | sol-000-lexicon | Lexicon | Read first — defines all coined terms |
 | sol-000-thematic-map | Thematic Map | Navigation guide |
 | sol-000-logic-ref | Logic Reference | Anti-hallucination guards |
-| sol-000-fact-check-log | Fact-Check Log (V16) | Verified dates, corrections, unverified claims, chronological index |
+| sol-000-fact-check-log | Fact-Check Log (V17) | Verified dates, corrections, unverified claims, chronological index |
 | sol-000b-digitalized-portal | The Digitalized Portal | **Philosophical foundation** (2020) |
 | sol-000c-dehumanizing | Dehumanizing One Fact at a Time | Statistics as false idol (2021) |
 | sol-000d-scales-scopes | On Scales, Scopes and Ladders | Scale-shifting framework (2021) |
@@ -149,17 +162,17 @@ No directory hierarchy — flat structure optimized for LLM context injection.
 | sol-062-butterfly-affect | The Butterfly Affect | Butterfly Affect — Closed World Assumption — Waterfall Paradox / Apr 29 2026 |
 | sol-063-closure-and-leisure | Closure and Leisure | The End Has No End, Revisited / End of World Orders at Every Scale / Open Set (Topological) / 2026-05-05 |
 | sol-064-flattening-cones | Flattening Cones | Lancelot's Charge / Users as Daemons / Distributed Malware / ABC Dystopia via Age Verification / 2026-05-07 |
-| sol-065-it-story | IT Story | The Cone of the Past Is Also Transformed / Small / Medium / 2026-05-09 |
+| sol-065-it-story | IT Story | The Cone of the Past Is Also Transformed / TikTok History / Semantic Filtering by LLMs / Hemiplegic Metaphysics / 2026-05-09 |
 | sol-066-doppelganger | Doppelgänger | Grandfather's Objects vs Millennials' Shorts / Doppler vs Redshift of Memory / Architectural Archives / 2026-05-16 |
 | sol-067-the-rummaging-area | The Rummaging Area | X's Posting Limits vs Frictionless AI / Freedom to Tinker / Rummaging Areas and the Severed Jacob's Ladder / 2026-05-21 |
 | sol-068-the-draft-for-the-drift | The Draft for the Drift | Drift Without Metamorphosis / Omnicause and the Omniexplainer / Frozen Framework Produces Drift / 2026-05-28 |
 | sol-069-the-distributed-krakens-have-been | The Distributed Krakens have been released | Distributed Blame Scheme / Release the Baits / Reversal of Suspicion / 2026-05-30 |
 | sol-070-e-mithridatism | e-Mithridatism | Mithridatism vs Vaccination / Release the Phials / Lost in Translation / 2026-06-02 |
 | sol-071-tell-homer | Tell Homer | Harmony vs Homeostasis / Focus Point / A Piece of Scrap / 2026-06-06 |
-| sol-072-predictions-second-batch-and-review | Predictions - Second Batch and Review | Review of the First Batch (sol-051) / Short-Term Prediction 1 / Short-Term Prediction 2 / 2026-06-09 |
+| sol-072-predictions-second-batch-and-review | Predictions - Second Batch and Review | Review of the First Batch (sol-051) / Return of Scarcity / No Clear-Cut Ending to the Iran War / Decoupling Lived and Virtual Presence / 2026-06-09 |
 | sol-073-pandoras-parabox | Pandora's Parabox | Unboxing as Digital Genre / Gonzo Structure / Pandora's Parabox / 2026-06-10 |
 | sol-074-the-dream-of-a-dream | The Dream of a Dream | FaaS / The Digital Statement Format / Three Disruptions of Repetition / 2026-06-15 |
-| sol-075-stone-soup | Stone Soup | Stone Soup / The Geopolitical Stone Soup / Diet / 2026-06-20 |
+| sol-075-stone-soup | Stone Soup | Stone Soup — Two Readings / The Geopolitical Stone Soup / Finger-Food Politics / 2026-06-20 |
 | sol-076-only-fans | Only Fans | Heatwave Bubble and Conspiracy Logic / Real vs Virtual / Digital Performative Jansenism (DPJ) / 2026-06-26 |
 | sol-077-aesops-reels | Aesop's Reels | Words as Liquidated Capital / Quicksand and Non-Newtonian Culture / The Iceberg and the Tanker / 2026-07-12 |
 | sol-078-bureaucrat-calculus-its-syntax-and | Bureaucrat Calculus: Its Syntax and Semantics | Ordinateur / Keys and Locks / The Automation of Control / 2026-07-14 |
@@ -171,15 +184,15 @@ No directory hierarchy — flat structure optimized for LLM context injection.
 | sol-084-jason-quixote | Jason Quixote | The Arday Affair as Quixotic Mirror / Inverted Quixote / Homomorphic Reactions / 2026-08-28 |
 | sol-085-under-the-shadow-of-soros | Under the Shadow of Soros | Sorites and the Gap Between Objects and Ideas / Individuals Are Not Statistics / Averages Fail for Ideas / 2026-08-31 |
 | sol-086-ai-anima-and-intelligence | AI - Anima & Intelligence | New AI Moral Panic / Artificial Anima vs Artificial Intelligence / Agentic AI = LLM + 1990s Multi-Agent Systems / 2026-09-12 |
-| sol-087-super-intelligence-from-first-principles | Super Intelligence from First Principles | ASI as a Conversation-Stopper / Definition With a Caveat / Problem 1 / 2026-09-18 |
+| sol-087-super-intelligence-from-first-principles | Super Intelligence from First Principles | ASI as a Conversation-Stopper / Two ASIs Beat One / Chaos Cannot Be Tamed / Complexity Classes Don't Collapse / 2026-09-18 |
 | sol-088-ardnassak | Ardnassak | Ardnassak / The Stage / Doomers as the Trojan Horse / 2026-09-19 |
-| sol-089-predictions-third-batch-and-review | Predictions - Third Batch and Review | AI-Written Review of Batches 1 and 2 / Prediction 1 / Prediction 2 / 2026-09-21 |
+| sol-089-predictions-third-batch-and-review | Predictions - Third Batch and Review | AI-Written Review of Batches 1 and 2 / Crisis in Academia / Crisis in Higher Education / OmniCrisis / Planet Wars / 2026-09-21 |
 | sol-090-weapons-of-mass-production | Weapons of Mass Production | Amending the 2020 Thesis / Weapons of Mass Production / The End of Scarcity / 2026-09-23 |
 | sol-091-willkommen-strangers | Willkommen, Strangers | Living History From the Inside / The "Nothing Ever Happens" Paradox / Relativity / 2026-09-28 |
-| sol-092-sad-meridians | Sad Meridians | Technological Revolutions Are Seen in Wars / 1 / 2 / 2026-10-02 |
+| sol-092-sad-meridians | Sad Meridians | Technological Revolutions Are Seen in Wars / Supply Chains / Singularity / Dual-Purpose Technology / Topological Revolutions / 2026-10-02 |
 | sol-093-the-battlenetwork-of-the-present | The Battlenetwork of the Present | What Would a Successful Revolution Mean? / Organized Force in Digital Times / The Battlenetwork / 2026-10-05 |
 | sol-094-377-reasons-why | 377 Reasons Why | The OpenAI Mathematical Batch / GitHub and arXiv / The Pumpkin Coach / 2026-10-08 |
-| sol-095-broken-filters | Broken Filters | October 6 / Toppling the Editorial Function / Falling Trees in the Forest / 2026-10-09 |
+| sol-095-broken-filters | Broken Filters | October 6 — The Day Written Culture Toppled? / Toppling the Editorial Function / The First Will Be the First / 2026-10-09 |
 | sol-096-frogs-personal-stories | Frogs Personal Stories | Frogger FPS / Ghosting Conspiracies / Hair-Splitting AI Fact-Checkers / 2026-10-12 |
 | sol-097-angkor-was | Angkor Was | Kardashev vs Speed of Transformation / Academia as We Know It Is Over / Acceleration Before Force / 2026-10-17 |
 | sol-098-naming-animals | Naming Animals | This Time Is Different / Riots Without a Narrative / The Elusive Commander-in-Chief / 2026-10-20 |
@@ -187,6 +200,149 @@ No directory hierarchy — flat structure optimized for LLM context injection.
 | sol-100-the-pension-under-the-skirt | The Pension under the Skirt | The Tartuffe Effect / Uncovering Surprises / Thermodynamics / 2026-10-23 |
 | sol-101-what-we-carry-out-of-the-ruins | What We Carry Out of the Ruins | Trust as the Spine of Western History / Four Tiers and Four Complexes / Academia Is No Longer Viable / 2026-11-02 |
 | sol-102-baryonic-trust | Baryonic Trust | The Signature in a Digital Society / Public Commitment and Inverted Permanence / Three Requirements for a Digital Signature / 2026-11-04 |
+| sol-103-the-church-of-the-normal-distribution | The Church of the Normal Distribution | Revision of sol-001: "producing" becomes marginally free / Killer of Tails / Global Funnel / End of Grant-Science / 2026-11-12 |
+| sol-104-the-placeholder-hypothesis | The Placeholder Hypothesis | Laplace Reversed / Huang Affair & AImemegate / Nvidia as Hormuz of Compute / Empty Seat of the Guarantor / 2026-11-16 |
+| sol-105-kerckhoffs-civilization | Kerckhoffs Civilization | Kerckhoffs Scale (levels 0–4) / Public Algorithm, Private Key / von der Leyen GPS Case / AI Black Boxes / 2026-11-23 |
+| sol-106-pushlack | Pushlack | First-Answer Syndrome / COVID Clapping Experiment / Unique Event as Ultimate Outlier / Grooming AI Where Data Are Rare / 2026-11-28 |
+
+## Archive — chronological reading list (V18)
+
+The archive is best read either chronologically (it shows how the ideas formed) or by cluster (see sol-000-thematic-map, "V18 — The Archive"). Roles below are the first key concepts of each file.
+
+| File | Title | Role | Date |
+|------|-------|------|------|
+| sol-a001-pancake-thinkers-rationality-and-epidemics | Pancake Thinkers — Rationality and Epidemics | Pancake Thinking / Three COVID examples | 2020-03-28 |
+| sol-a002-tocqueville-on-steroids | Tocqueville on steroids | Tocqueville Paradox on Steroids / Hygiene Hypothesis as Biological Equivalent / Herd Conformity and Virtue Signalling | 2020-05-05 |
+| sol-a003-parmenides-vs-heraclitus-and-the-sanitary-cri | Parmenides vs Heraclitus and the Sanitary Crisis | Parmenides vs Heraclitus after Lockdown / Transformative Experience / The Convict at the Scaffold | 2020-05-07 |
+| sol-a004-the-great-wall-of-china-effect | The Great Wall of China Effect | The Great Wall of China Effect / Carroll's 1:1 Map / Deflationary State of Mind | 2020-05-23 |
+| sol-a005-distributed-kafka-complex | Distributed Kafka Complex | Distributed Kafka Complex / Karens of the World / Herd Immunity by Conformity | 2020-05-27 |
+| sol-a006-xerxes-digital-complex | Xerxes Digital Complex | Xerxes Digital Complex / Two Kinds of Law / Will as Magic | 2020-07-12 |
+| sol-a007-coming-soon | Thinking the future of Social Media | Programme of the Newsletter / Properties of Social Media | 2020-11-12 |
+| sol-a008-social-media-2020-an-overview | Social Media 2020 : an overview | Three Essential Features of Social Media Content / Non-Essential Features | 2020-11-12 |
+| sol-a009-unlearn-what-you-thought-about-social | Unlearn what you thought about social communication - Part 1. | Perennity of Information / Free Speech Depends on the Medium | 2020-11-13 |
+| sol-a010-pseudonymity-is-not-an-option | Pseudonymity is not an option | Against Banning Anonymity / Real Name Makes No Sense Online / Three Principles | 2020-11-16 |
+| sol-a011-unlearn-what-you-thought-about-social-9cc | Unlearn what you thought about social communications - Part 2. | No Ownership of Published Information / No Right to Own a Conversation | 2020-11-26 |
+| sol-a012-serendipity-and-social-media | Serendipity and Social Media | Algorithmic Certainty Replaces Randomness / Social Media as Search Engines | 2020-12-01 |
+| sol-a013-on-social-feedback | On social feedback | Social Feedback Replaces the Editorial Institution / Public vs Private Feedback | 2020-12-11 |
+| sol-a014-leonine-goes-social | Leonine Goes Social | Leonine Contract / Shades of Grey Censorship / Principles | 2020-12-18 |
+| sol-a015-the-samizdat-point | The Samizdat Point | The Samizdat Point / Personal Resilience Strategy / Collective Task | 2021-01-14 |
+| sol-a016-independence-declaration-of-social | Independence Declaration of Social Media | Social Media as Evolved Email / One SMTP Nobody Owns / Social Media Content Publishing Protocol | 2021-02-20 |
+| sol-a017-the-end-has-no-end | The End has no End | The End Has No End / Cost of Endlessness / The Borderless Culture and its Allies | 2021-03-09 |
+| sol-a018-the-lamfada-project-c12 | The Lamfada Project | Motivation / Philosophy / White Paper | 2021-04-02 |
+| sol-a019-the-lamfada-project | Dualism and all that | Reluctant Dualism / From Free Speech to Free Publication / Publication Is Not Data | 2021-04-20 |
+| sol-a020-on-the-network-union-proposal | On The Network Union Proposal | Network Union (Balaji Srinivasan, 1729) / Limits / The Meta Network | 2021-05-14 |
+| sol-a021-plausible-deniability-and-dependences | Plausible Deniability and Dependences | Private Messages Are Not Publications / Publishing Keys to Keep Privacy / Social Posts Need the Opposite | 2021-06-06 |
+| sol-a022-social-search-engines-sse | Social Search Engines - SSE | The Social Media Centaur / Scientific Communication after Print / Discussion vs Reading | 2021-07-09 |
+| sol-a023-statutes-and-statues | Statutes and Statues | Profile as Prison / Profiles as Skewed Statistics / Upside-down Borders | 2021-08-04 |
+| sol-a024-legacy-and-digital-culture | Legacy and Digital Culture | Bitcoin Has No Vertical Transfer / Ideas Do Not Die / Too Much Memory Is Less Memory | 2021-09-03 |
+| sol-a025-a-personal-journey | A personal journey | From Computability to Religion / Functional Truths / Time as the Only Guardrail | 2021-10-28 |
+| sol-a026-free-will-and-observation | Free will and Observation | Free Will and Observation Are Dual / Quantum Mechanics and Free Will as Flip Sides / Method | 2021-10-30 |
+| sol-a027-why-you-cant-find-an-explanation | Why you can’t find an explanation for everything | A Countable World / Reflexivity Is the Mother of All Paradoxes | 2021-10-31 |
+| sol-a028-2021-how-it-started-how-its-going | 2021: How it started, how it's going | Social Contract as an Operating System / The 90+% Church / The Austr(i)a(n)lian Touch | 2021-12-27 |
+| sol-a029-preparing-for-the-unexpected | Preparing for the Unexpected | Secondary Crime Scene / Keeping It Polite / Not the Right Alley of the Library | 2022-02-03 |
+| sol-a030-few-ideas-on-a-strategy-curriculum | Few Ideas on a Strategy Curriculum | Security vs Engineering Mindset / Seven Curriculum Ideas | 2022-03-31 |
+| sol-a031-on-proofs-of-identity-and-reputation | On Proofs of Identity and Reputation | Identity Documents Are Modern / The Idiocy Paradox / Open and Closed at Once | 2022-05-16 |
+| sol-a032-on-reputation-in-a-digital-era | On Reputation in a Digital Era | Reputation as Social Construct / Asymmetry / Influence Peddling | 2022-05-23 |
+| sol-a033-ostracism-as-a-service | Ostracism as a Service | Ostracism as a Service / Technological Liabilities / Unplugged | 2022-06-12 |
+| sol-a034-partial-communications | Partial Communications | Who and When over What / Partial Communications | 2022-06-16 |
+| sol-a035-the-too-visible-invisibles | The Too Visible Invisibles | Abundance Morphs Problems / Smoke without Fire / Politics as Influencing | 2022-06-21 |
+| sol-a036-the-black-hole-pun-intended | The Black Hole - Pun Intended | Virtuality Erases Limits / Erosion of Institutions / A Mountain at the End of the Road | 2022-08-27 |
+| sol-a037-fear-and-loathing-in-social-mediaistan | Fear and Loathing in Social Mediaistan | Nowhere to Flee / New Public Figures / Juxtapositions | 2022-09-08 |
+| sol-a038-superposition-state | Superposition State | Words Outrun Swords / The Global Temptation / Citizens in Superposition | 2022-09-28 |
+| sol-a039-bribe-back-better | Bribe Back Better | Musk's Twitter as Epiphany / Zero Is a Special Number / Fact-Checked out of Existence | 2022-11-01 |
+| sol-a040-2022-sitrep | 2022 SitRep | History Is Back, with a Twist / All-in, Every Time / Twitter on the Ropes | 2022-12-20 |
+| sol-a041-the-social-media-mental-landscape | The Social Media Mental Landscape | Coulrophobia / Midjourney and Dante | 2023-01-16 |
+| sol-a042-nudges-all-the-way-down | Nudges all the Way Down | The Foam of the Search Engines / The Return of the Mechanical Turk / Tennis with a Changing Racket | 2023-01-28 |
+| sol-a043-inside-the-doomsday-machine-30 | Inside the Doomsday Machine 3.0 | Epistemic Subprime / Sunset of Evidence / The Poisoned Straw Man | 2023-02-11 |
+| sol-a044-data-diet-and-the-sin-of-radical | Data Diet and the Sin of Radical Abstinence (repost of July 2020) | Repost | 2023-02-18 |
+| sol-a045-on-the-internet-nobody-knows-you | On the Internet, Nobody Knows you are a Human | Reverse Turing Test / Speed Limits for Robots / Right Issues, Wrong Solutions | 2023-03-28 |
+| sol-a046-mathematical-necessity-nature-and | Mathematical Necessity, Nature and the bed of Procrustes | Asymmetric Provability of "the Brain Is a Computer" / Two Kinds of Proof / Deutsch's Principle Does Not Settle It | 2023-04-04 |
+| sol-a047-twitter-and-substack | Twitter and Substack | Twitter vs Substack | 2023-04-07 |
+| sol-a048-mathematics-physics-life-and-all | Mathematics, Physics, Life and all that | Beamers and Screens / Computability and Epistemology | 2023-04-16 |
+| sol-a049-fire-ai-and-the-fall-from-eden | Fire, AI, and the Fall from Eden | Knowledge and the Fall / Fire / Treasures and Dragons | 2023-04-21 |
+| sol-a050-from-a-to-i-and-vice-versa | From 'A' to 'I' and vice versa | From 'A' to 'I' / Seeing vs Understanding / Kristalltag | 2023-05-03 |
+| sol-a051-blinded-by-the-mights | Blinded by the Mights | X for Y Used for Z / The General-Purpose Paradox / On the Edge of a Cliff | 2023-05-15 |
+| sol-a052-the-great-white-sheet | The Great White Sheet | Warriors, Priests and the Rest / With Great Fears Come Great Manipulations / LLMs Are Free Speech | 2023-05-16 |
+| sol-a053-it-has-gone-awry | IT Has Gone Awry | Control Is a Two-Way Street / Crisis Standards of Care / Attention Socialised | 2023-05-31 |
+| sol-a054-orthospeech | Orthospeech | Political Correctness Overclocked / Setting the Agenda / Inversion | 2023-06-06 |
+| sol-a055-dos | D³OS | D³OS — Double Distributed Denial of Service / Legacy Media as Launchers / Way Forward | 2023-06-10 |
+| sol-a056-the-global-larsen-effect | The Global Larsen Effect | The Global Larsen Effect / Bullet Time (PowerPoint precedent) / Three Predictions | 2023-06-16 |
+| sol-a057-interpolations | Interpolations | Zooming In and Out / Interpolation | 2023-06-26 |
+| sol-a058-a-void | A Void | A Void (Perec) / Système D Disappears / Processed | 2023-07-10 |
+| sol-a059-the-baryons-strike-back | The Baryons Strike Back | Baryons vs Leptons / Baryonic Keys / Propagating Secrets to an Unknown Future | 2023-08-17 |
+| sol-a060-dont-take-offense-for-granted | Don't Take Offense for Granted | Defence Has the Upper Hand / Fractal Guerrillas / Denial of Service as the Shape of War | 2023-08-20 |
+| sol-a061-the-nabokov-defense | The Nabokov Defense | Fractal Lies / Fact-Checkers of the Material World / Orienting in a Virtual Landscape | 2023-08-25 |
+| sol-a062-the-aisenberg-incertitude-principle | The AIsenberg Uncertitude Principle | Moving Target of Intelligence / Labours for an AGI / AIsenberg Uncertainty | 2023-08-28 |
+| sol-a063-flatters-of-the-world | Flatters of the World | Flatters of the World / The Great Turning | 2023-08-30 |
+| sol-a064-the-new-balkan-powder-keg | The new Balkan Powder Keg | The New Balkan Powder Keg / The Rise of GeoCorp / Huygens Clocks | 2023-09-18 |
+| sol-a065-borders-without-borders | Borders without Borders | Observation/Creation Axis / LaM(p)edusa / You Are Here | 2023-10-02 |
+| sol-a066-the-social-media-religious-landscape | The Social Media Religious Landscape | Social Media Hacks Religious Tendencies / Two Competing Swarms / The Confirmation Jail | 2023-10-16 |
+| sol-a067-digital-scale-topology | Digital Scale Topology | The Three Stooges / The Israel–Hamas War as Poster Child / Return of Materiality | 2023-10-23 |
+| sol-a068-gonzo-social-media | Gonzo Social Media | Grok as Gonzo / From Eyeballs to Typing Hands / Bubble and Larsen Effects | 2023-11-05 |
+| sol-a069-anti-protocols-and-network-state | Anti-Protocols and Network State Proposal | Might Makes Right / Code Requires a Machine / Incentives Are Not Enough | 2023-11-10 |
+| sol-a070-the-permanent-epiphany | The Permanent Epiphany | Serial Moral Epiphanies / Carved in Silicium | 2023-11-15 |
+| sol-a071-2023-quite-a-ride | 2023 - Quite a Ride | AI Mainstream / Freedom of Speech vs Reach / Evanescence | 2023-12-12 |
+| sol-a072-broken-standards | Broken Standard | Broken Standard / The Lost Decoherence / Instagramility | 2023-12-21 |
+| sol-a073-towards-a-digital-society-manifesto | Towards a Digital Society Manifesto - Part 1 | End of the Beginning / The Realms of Reality / Four Tiers | 2023-12-28 |
+| sol-a074-towards-a-digital-society-manifesto-415 | Towards a Digital Society Manifesto - Part 2 | The Talisman / What Is a Woman? (Priests) / Dogmarvatism | 2024-01-02 |
+| sol-a075-news-from-cyberia | News from Cyberia | Due Processed / Reach Is Speech / A Closed Platform | 2024-01-20 |
+| sol-a076-zizo-zoom-in-zoom-out | Zizo : Zoom In Zoom Out | Jacob's Ladder and Google Maps / Map and Territory / Establishing Truth | 2024-02-19 |
+| sol-a077-helen-bats-windmills-and-all-that | Helen, Bats, Windmills and all that | Small Steps (Browning) / Bats and Social Media (Gemini) / Modern Helens and Dulcineas | 2024-02-28 |
+| sol-a078-the-web-of-revelations | The Web of Revelations | Unveiling vs Revelation / Web of Revelations / The End of Debate | 2024-03-01 |
+| sol-a079-operation-thwart-speed | Operation Thwart Speed | A Glitch in the Matrix / Time Is the Essence of the Medium / If You're Not Paranoid You're Crazy | 2024-03-20 |
+| sol-a080-the-opening-of-society-and-its-allies | The Opening of Society and its Allies | Coordination over Edition / Negative Rules and Open Possibilities / Digital Markets Are Inverted | 2024-04-17 |
+| sol-a081-staring-at-the-states | Staring at the States | The State as Statistics Producer / (In)stabilities / Demopoly | 2024-05-15 |
+| sol-a082-rainbow-attacks | Rainbow Attacks | Rainbow Table Attack / AI Creates the World in Its Own Pre-image / Political Rainbow Attack | 2024-06-02 |
+| sol-a083-republic | (Re)Public | Res Publica / Elections vs Consensus in Distributed Systems / Herd Immunity | 2024-06-21 |
+| sol-a084-unburdened-by-past-failures | Unburdened by Past Failures | Elections as Revealers / Memory in a Digital Society | 2024-07-07 |
+| sol-a085-what-is-a-book-anyway | What is a Book Anyway? | Technology Shapes Art / Hyperref / Generative AI and Books | 2024-07-30 |
+| sol-a086-authorizations | Authorizations | Authorizations to Think / Percolation of Authorisations / "Where Is Your Authorization to Think?" Is the New "Show Me Your ID" | 2024-08-13 |
+| sol-a087-digital-constitutions | Digital Constitutions | Inflection Point / Netizens Replace Citizens / Digital Rights | 2024-08-18 |
+| sol-a088-social-protocols-a-quarter-of-century | Social Protocols a Quarter of Century Later | 1997 → 2024 / Three Lessons / Towards a Social Media Protocol | 2024-08-28 |
+| sol-a089-collapse-of-the-wave-function-day | Collapse of the Wave Function Day | Collapse of the Wave Function / The 50/50 Fallacy / Relativity of Time | 2024-11-05 |
+| sol-a090-rhythmic-gymnastics | Rhythmic Gymnastics | Byzantine Generals / Implications / Elections vs Social Media | 2024-11-08 |
+| sol-a091-decoupling-from-reality | Decoupling from Reality | Performing Instead of Acting / Society of the Debacle | 2024-11-11 |
+| sol-a092-stabilities | Stabilities | Societies Are Spacetime Objects / Open Borders, Closed History / The Plasticity of the Past | 2024-11-12 |
+| sol-a093-the-siseneg | The Siseneg | The Siseneg (Genesis reversed) / Counting Stars | 2024-11-26 |
+| sol-a094-kinetix | KinetiX | Kinetic Bombardment Is Within Reach / Numbers (with author's correction) / Considerations at Four Scales | 2024-11-27 |
+| sol-a095-through-the-unlooking-glass | Through the Unlooking-Glass | X vs Bluesky / Self-Segregation | 2024-11-29 |
+| sol-a096-kin-ethics | Kin Ethics | Lawyers and All That / Words and Swords Reunited / Laws of Similar | 2024-12-03 |
+| sol-a097-2024-dodged-bullets | 2024 - Dodged Bullets | Fight Fight Fight / The Ultimate Frontier / Freedom to Think | 2024-12-10 |
+| sol-a098-2025-urbi-et-orbi-realignment | 2025 - Urbi et Orbi Realignment | No More Truces / The Doge's Palace / EU's Turning Point | 2024-12-26 |
+| sol-a099-a-political-compass-for-the-xxi | A Political Compass for the XXI | Deep Tech vs Deep State / Five Binary Dimensions | 2025-01-04 |
+| sol-a100-mysterious-mists | Mysterious Mists | The Ball of Wool / DDoS on Common Sense / Divide et Impera | 2025-01-13 |
+| sol-a101-eye-of-the-slug | Eye of the Slug | The Eye of the Slug / The Narrator Fallacy / Inertia | 2025-01-17 |
+| sol-a102-red-hearring | Red He(a)rring | Losing the Tracks / Hearings that Make Your Ears Ring / Pitești | 2025-02-01 |
+| sol-a103-technopopulism-10 | Technopopulism 1.0 | Three Conflicts in One Election / DOGE vs USAID / I Golem | 2025-02-05 |
+| sol-a104-syneleusis | Syneleusis | Syneleusis / Centralisation vs Decentralisation / Paradoxes | 2025-02-09 |
+| sol-a105-nylad-bob | Nalyd Bob | Dylan as Parenthesis | 2025-02-17 |
+| sol-a106-people-of-the-mook | People of the Mook | The Darryl Cooper Controversy / Upside-down Morality / Intentional Rule-Based Disorder | 2025-03-15 |
+| sol-a107-beyond-the-looking-glass | Beyond the Looking-Glass | Post-Mass-Media Era / Wag the Dog Reversed / Mediatic Reversal | 2025-03-18 |
+| sol-a108-the-receding-before-the-tsunami | The Receding before the Tsunami | The Broken Narrative / Implosion, Not Explosion | 2025-04-06 |
+| sol-a109-the-no-non-wokes-land | The No-non-Woke's Land | The No-Non-Woke's Land / Three Wokistans / A New Story | 2025-04-24 |
+| sol-a110-the-social-postman | The Social Postman | The Postman / The Influencerman / Medium (Is) Matter(s) | 2025-06-03 |
+| sol-a111-samson-and-delilah | Samson and Delilah | Horatii and Curiatii / Rhythm and Harmony / Flashpoint Warfare | 2025-06-13 |
+| sol-a112-the-global-potemkin-village | The Global Potemkin Village | The Global Potemkin Village / Kim and Kim / Nim | 2025-06-24 |
+| sol-a113-brainwashing-from-a-digital-viewpoint | Brainwashing from a Digital Viewpoint | Selected Attention Media / The 101 of Brainwashing / Beyond Paranoia | 2025-08-12 |
+| sol-a114-fake-squared | Fake Squared | Fake Squared / Cashing In | 2025-09-10 |
+| sol-a115-topolgical-speech | Topolgical Speech | Upside Down / Against Bothism / Fire Fountains | 2025-09-20 |
+| sol-a116-the-aircraft-carrier-and-the-banana | The Aircraft Carrier and the Banana | The Aircraft Carrier and the Banana Test / Digital Bothism / Data Silos | 2025-09-26 |
+| sol-a117-digital-culture-and-forced-instantiation | Digital Culture and Forced Instantiation | Forced Instantiation / The Digital Trinity / "Reaction to" as Lifestyle | 2025-10-04 |
+| sol-a118-leibnizs-nightmare | Leibniz's Nightmare | The AntiChrist Returns / Ante/Anti / Leibniz's Nightmare — End of Causality | 2025-10-08 |
+| sol-a119-cheating-death | Cheating Death | Disclaimer / Blitz / Anatomy of Online Controversies | 2025-10-23 |
+| sol-a120-the-fibralist-manifesto-opening-salvo | The Fibralist Manifesto - Opening Salvo | Pre-political Ideology for a Digital Civilisation / Unfit Institutions / Spacetime and Stability | 2025-11-02 |
+| sol-a121-the-frag-hypothesis | The Frag Hypothesis | Is It Better? / The Frag Hypothesis | 2025-11-12 |
+| sol-a122-polanyi-and-chesterton-are-in-a-field | Polanyi and Chesterton are in a Field | Polanyi and Chesterton / The Unsayable and the Unsaid / The Real and Its Trouple | 2025-11-17 |
+| sol-a123-prisoner-of-the-funfair | Prisoner of the Funfair | The House of Mirrors / Sirens Not Knowing How to Swim / Narcissus, Everywhere | 2025-11-28 |
+| sol-a124-2025-bite-the-bullets | 2025 - Bite the Bullets | Charlie Kirk's Assassination as Turning Point / AI as Meta-Trend / Constructive Turn | 2025-12-15 |
+| sol-a125-the-thing-of-the-day-2025 | The Thing of the Day - 2025 | The Thing of the Day — 2025 | 2025-12-23 |
+| sol-a126-ed-heated-out | Ed Heated Out | Authenticity No Longer Matters / Select on the Menu / Backward Serendipity | 2025-12-28 |
+| sol-a127-bootstrapping-fibralism | Bootstrapping Fibralism | Build, Don't Destroy / Language First / Post-liberal Institutions | 2026-01-03 |
+| sol-a128-fibralism-and-borders-a-topological | Fibralism and Borders: A Topological Revolution | Time over Space / Topological Revolution and Synchronisation / Local Survivability Principle (LSP) | 2026-01-18 |
+| sol-a129-the-synchronized-symphony | The Synchronized Symphony | Synchronicity without a Cause / The Name Is Legion / Hell and the Antichrist | 2026-02-15 |
+| sol-a130-the-what-and-the-why | The What and the Why | The What and the Why / News as a Commodity / The Synthetic Front | 2026-03-02 |
+| sol-a131-word-war-i | Word War I | Word War I / In the Beginning Was the Word / The Social Media Word | 2026-03-06 |
+| sol-a132-ai-context-files | AI Context Files and AI produced book | AI Context Files / AI-Produced Books | 2026-03-27 |
 
 ## Relationship map
 
@@ -1132,10 +1288,99 @@ sol-102 → fib-006 + fib-008 (material anchor of identity; protocol-level trust
 ### Corpus status as of V16
 
 Total files: 150 (145 articles + lexicon + thematic map + logic reference + fact-check log + README).
-Most recent article: sol-102 (Baryonic Trust, 4 November 2026).
+Most recent article as of V16: sol-102 (Baryonic Trust, 4 November 2026).
 Not yet integrated: 130 older published posts from the archive (2020–2026), e.g. "The End has no End",
 "The Synchronized Symphony", "Towards a Digital Society Manifesto" (Parts 1–2), "The Baryons Strike Back",
 "Pancake Thinkers" — referenced by Phase 6 articles and natural candidates for a V17 archaeology pass.
+*(Superseded: all integrated in V18 as sol-a001 – sol-a132.)*
 The companion page "AI Context Files and AI produced book" (27 Mar 2026) on Substack describes this repository;
 sol-073 (Pandora's Parabox) explains its purpose ("reboxing").
+
+## V17 additions — November 2026 (sol-103 to sol-106)
+
+| File | Title | Date | Cluster |
+|------|-------|------|---------|
+| sol-103-the-church-of-the-normal-distribution | The Church of the Normal Distribution | 2026-11-12 | AI & Mathematics Shock / Culture & Statistics |
+| sol-104-the-placeholder-hypothesis | The Placeholder Hypothesis | 2026-11-16 | Narrative Control / Deep State vs Deep Tech |
+| sol-105-kerckhoffs-civilization | Kerckhoffs Civilization | 2026-11-23 | Trust Architecture / Narrative Control |
+| sol-106-pushlack | Pushlack | 2026-11-28 | AI & Narrative Control / Epistemology |
+
+Four articles written over sixteen days, read best as two pairs:
+
+- **The mean machine** — sol-103 revisits the founding thesis six years on (sol-001): information *production*
+  is now (almost) marginally free; statistical machines erase the outlier ("killer of tails"), so culture drifts
+  towards a "global funnel"; grant-based academia loses its rationale. sol-106 tests it experimentally: AIs
+  answer about the 2020 COVID clapping with a smoothed, consensus first answer and yield only under sustained
+  pushback ("Pushlack"); the first answer is the new first page of Google, and rare-data topics are where AI
+  discourse can be groomed.
+- **The hidden key** — sol-104 reads the Jensen Huang affair, the Anthropic IPO, the Microsoft outage and the FAA
+  ground stop as an "alignment of stars" around AI, with institutions issuing contradictory explanations and memes
+  replacing discussion ("AImemegate"); AI is the demon at industrial scale and the seat of the guarantor is empty
+  ("placeholder"). sol-105 generalises: a Kerckhoffs level-4 society publishes its algorithm and keeps its key
+  (case study: the 2025 von der Leyen GPS-jamming story).
+
+**New terms (V17):** Church of the Normal Distribution, Killer of Tails, Global Funnel, Placeholder Hypothesis,
+AImemegate, Kerckhoffs Scale / Kerckhoffs Civilization, Pushlack, First-Answer Syndrome.
+
+**Relationship additions:**
+```
+sol-103 amends sol-001 (second explicit revision after sol-090)
+sol-103 → sol-106 (statistical erasure of the outlier, tested on the COVID clapping)
+sol-104 → sol-053 / sol-061 (deep state vs deep tech, public phase)
+sol-106 → sol-079 (second mechanism for distorting AI answers)
+sol-105 → sol-097 (Kerckhoffs vs Kardashev) and → sol-102 (trust architecture: visibility of decisions)
+```
+
+**Fibralist bridges (V17):**
+```
+sol-103 → fib-006 (Keel as non-average identity)
+sol-105 → fib-008 (Pax Fibris: protocol-level trust without a hidden key)
+sol-106 → fib-006 (Calendar as memory: a community remembers the exception)
+```
+
+### V17 verification pass
+- Dates and verbatim contents of the 145 V16 article files re-checked against the export of 2026-11-30: no changes.
+- Fixed: chronological index of sol-000-fact-check-log (stopped at sol-099; now complete to sol-106); closing tags
+  of sol-000-lexicon (premature) and sol-000-thematic-map (content after the end); seven truncated role descriptions
+  in this README and in the thematic map (sol-065, sol-072, sol-075, sol-087, sol-089, sol-092, sol-095).
+- New fact_check blocks: 2 corrections (peer review history in sol-103; Mosaic date in sol-106), 5 unverified
+  items, and a post-publication note on Huang's reinstatement (sol-104; logic-ref err-019).
+
+### Corpus status as of V17
+
+Total files: 154 (149 articles + lexicon + thematic map + logic reference + fact-check log + README), plus
+*The Crossing* v4 (md/html/pdf/epub) and *The Powers That Be* (pdf).
+Most recent article: sol-106 (Pushlack, 28 November 2026).
+Not yet integrated (as of V17): 130 older published posts from the archive — *integrated in V18, see below.*
+
+## V18 additions — The Archive (sol-a001 to sol-a132)
+
+**What was added.** 132 files: 129 newsletter posts never integrated before, the 2023 repost of Data Diet (sol-a044,
+pointer to sol-000q), a Substack thread (sol-a047) and the Substack page describing this repository (sol-a132).
+They span the whole life of the Substack, from Pancake Thinkers (March 2020, Medium original) to Word War I (March 2026).
+
+**How it connects.** 13 archive clusters (thematic map) and 12 cross-cutting threads join the archive to the main series:
+social media protocol (O), trust & reputation (P), orbital weapons (Q), institutions to fibralism (R), computability (S),
+Dorian Gray (T), yearly reviews & predictions (U), the end has no end (V), narrative control (W), the WWII myth (X),
+statistics as false idol (Y), warfare (Z). 329 hyperlinks between posts are encoded as relations in both directions.
+
+**What it changes.** The archive shows the genealogy of the main concepts:
+- the first texts (2020) are about COVID statistics and conformity (sol-a001–sol-a006), before the social-media
+  programme of November 2020 (sol-a007–sol-a016) and the Lamfada protocol (sol-a018);
+- reputation and trust (sol-a031, sol-a032, sol-a059) precede the trust trilogy of 2026 by four years;
+- the four tiers (sol-a073), the Byzantine reading of elections (sol-a090), netizenship (sol-a092) and the five-bit
+  political compass (sol-a099) prepare sol-052 and the Fibralist Manifesto (sol-a120, Nov 2025), whose two sequels
+  (sol-a127, sol-a128) are also included;
+- the yearly reviews 2021–2025 (sol-a028, sol-a040, sol-a071, sol-a097, sol-a124) give the author's own reading of each year.
+
+**Fact-check.** See sol-000-fact-check-log, "V18 update" (4 corrections, 3 unverified items, a full chronological
+index of all 281 article files) and sol-000-logic-ref err-021 to err-026.
+
+### Corpus status as of V18
+
+Total files: 286 (281 articles + lexicon + thematic map + logic reference + fact-check log + README), plus
+*The Crossing* v4 (md/html/pdf/epub) and *The Powers That Be* (pdf).
+Coverage: every published post of the Substack as of 30 November 2026 (279 newsletter posts, plus one thread and one page;
+the repost sol-a044 points to sol-000q).
+Most recent article: sol-106 (Pushlack, 28 November 2026). Earliest: sol-a001 (Pancake Thinkers, 28 March 2020).
 

@@ -5,12 +5,18 @@
   <title>The Spear of Lugh — Core Lexicon</title>
   <category>Reference</category>
   <status>Active_Reference</status>
-  <last_updated>2026-11-10</last_updated>
-  <version>v16</version>
+  <last_updated>2026-11-30</last_updated>
+  <version>v18</version>
   <instruction_for_ai>
     Read this file first. All terms marked [SoL] are original coinages from this corpus.
     When these terms appear in any sol-0XX file, use the definitions here.
     Do not substitute common dictionary definitions for these terms.
+    V18 (2026-11-30): integrates the whole Substack archive (132 files sol-a001 to sol-a132, March 2020 –
+    March 2026). Adds every term coined in the archive (section "V18 Archive Terms") and corrects
+    genealogies: several concepts first appeared in archive posts earlier than the files they were
+    attributed to (see "V18 Genealogy corrections"). Attribute first_in= gives the earliest file.
+    V17 (2026-11-30): adds the terms coined in sol-103 to sol-106 (12–28 Nov 2026) in the
+    section "V17 New Terms".
     V16 (2026-11-10): adds the terms coined in sol-063 to sol-102 (Phase 6, May–Nov 2026) and
     corrects two genealogies: "Eigenvalue Convergence" is coined in sol-024g (2024), not sol-000l;
     the Möbius strip is introduced in sol-015b (2023), not sol-000m. Facts by Fiat is redefined
@@ -188,7 +194,7 @@ the primary example: they are presented as neutral convenience tools but constit
 prerequisite for authorization-based citizenship. The danger is capability, not current intent.
 </entry>
 
-<entry term="Authorization Based Citizenship (ABC)" coined_in="sol-016" type="SoL">
+<entry term="Authorization Based Citizenship (ABC)" coined_in="sol-000j" first_in="sol-000j" developed_in="sol-016 sol-a028 sol-a086" type="SoL" corrected_in="V18">
 A regime in which access to fundamental activities (work, travel, finance) requires institutional
 authorization tied to digital identity. Inverts the republican principle: legitimacy flows from
 institution to citizen rather than citizen to institution. The right to be left alone is replaced
@@ -270,14 +276,14 @@ these two ontological categories.
 
 ## Fibralist Terms (shared with The Fibralist Corner)
 
-<entry term="Fibralism" coined_in="fib-002" type="SoL">
+<entry term="Fibralism" coined_in="sol-a120" first_in="sol-a038" developed_in="sol-a127 sol-a128 fib-002" type="SoL" corrected_in="V18">
 A societal ideology designed for the digital era, focusing on temporal continuity (vertical,
 generational growth) rather than spatial organization (horizontal, territorial growth). It is
 pre-political — strategy rather than tactics. The constructive response to the institutional
 collapse documented in The Spear of Lugh. See Fibralist AI Sources repository for full treatment.
 </entry>
 
-<entry term="Fibrizen" coined_in="fib-002" type="SoL">
+<entry term="Fibrizen" coined_in="sol-a120" developed_in="sol-a127 fib-002" type="SoL" corrected_in="V18">
 The Fibralist version of citizen — defined by active commitment and belonging to a specific
 cultural Fiber rather than by geographical place of birth. A Fibrizen is a participant in a
 civilizational project and a cultural legacy. High-data identity as opposed to Zero-Data Identity.
@@ -414,7 +420,7 @@ digital space is attracted toward the same forms, faces, and answers.
 
 ## V16 New Terms (Phase 6 — sol-063 to sol-102, May–November 2026)
 
-<entry term="Open Set (Digital Culture)" coined_in="sol-063" type="SoL" added_in="V16">
+<entry term="Open Set (Digital Culture)" coined_in="sol-063" first_in="sol-a017" type="SoL" added_in="V16" corrected_in="V18">
 A public issue whose discussion contains none of its boundary points: every advance in understanding leaves the issue open. Coined here as a technical (topological/computability) description of the absence of closure in digital culture. See sol-068, sol-072, sol-074.
 </entry>
 
@@ -591,7 +597,7 @@ Hypothetical constitutional protection of freedom of thought, needed when AI int
 </entry>
 
 <entry term="Survived Abundance" coined_in="sol-090" type="SoL" added_in="V16">
-Abundance as a threat to be survived (vs Klein & Thompson's abundance to be built).
+Abundance as a threat to be survived (vs Klein &amp; Thompson's abundance to be built).
 </entry>
 
 <entry term="Boat Relativity (Media)" coined_in="sol-091" type="SoL" added_in="V16">
@@ -634,7 +640,7 @@ The digital inversion of Newtonian causality: change happens before the forces t
 Mass unrest without a unifying narrative because the top-down infrastructure has died and no distributed one has replaced it (application of the Hyperpresent, sol-039).
 </entry>
 
-<entry term="Social Kaleidoscope" coined_in="sol-099" type="SoL" added_in="V16">
+<entry term="Social Kaleidoscope" coined_in="sol-099" first_in="sol-a006" type="SoL" added_in="V16" corrected_in="V18">
 A society fragmented into factions that each experience the same event through their own media production and feed, without convergence.
 </entry>
 
@@ -658,8 +664,8 @@ Trust among strangers implemented as a ritual protocol; model for digital trust 
 The modern citizen status interpreted as an identity-verification protocol for exclusive belonging, now failing.
 </entry>
 
-<entry term="Baryonic Trust / Baryonic Key (BK)" coined_in="sol-102" type="SoL" added_in="V16">
-Trust anchored in unclonable physical objects used in cryptographic protocols, providing proof of reality, proof of intentionality and friction. Developed from "The Baryons Strike Back" (Aug 2023, not in this repository).
+<entry term="Baryonic Trust / Baryonic Key (BK)" coined_in="sol-a059" developed_in="sol-102" type="SoL" added_in="V16" corrected_in="V18">
+Trust anchored in unclonable physical objects used in cryptographic protocols, providing proof of reality, proof of intentionality and friction. Developed from "The Baryons Strike Back" (Aug 2023, now sol-a059).
 </entry>
 
 <entry term="Proof of Reality / Proof of Intentionality" coined_in="sol-102" type="SoL" added_in="V16">
@@ -671,14 +677,12 @@ Forty articles written between 5 May and 4 November 2026, after the Iran War Chr
 and the Phase 5 arc (sol-058–062). Sub-arcs: (1) Open Set / closure and drift (sol-063–068);
 (2) distributed narrative control (sol-069, sol-070, sol-079, sol-096); (3) Iran war chronicle II and
 the Versailles MOU (sol-074, sol-075, sol-077); (4) digital morality and bureaucracy (sol-076, sol-078,
-sol-081); (5) the AI & Mathematics Shock (sol-086–088, sol-090, sol-094, sol-095, sol-097);
+sol-081); (5) the AI &amp; Mathematics Shock (sol-086–088, sol-090, sol-094, sol-095, sol-097);
 (6) the French Unrest Chronicle (sol-093, sol-097–sol-100); (7) the Trust Architecture trilogy
 (sol-083, sol-101, sol-102); (8) the Predictions Ledger (sol-072, sol-089). The phase's leitmotiv is
 the absence of closure ("open set") and its constructive answer is material, reputation-based trust.
 </entry>
 
-</content>
-</document>
 
 ---
 
@@ -693,7 +697,7 @@ The Topological Revolution created a disharmony between words (light speed) and 
 (horse speed). Orbital systems resolve this disharmony on the sword side.
 </entry>
 
-<entry term="Orbital Strike Platform" coined_in="sol-027" type="SoL">
+<entry term="Orbital Strike Platform" coined_in="sol-027" first_in="sol-a094" developed_in="sol-a096 sol-026 sol-041" type="SoL" corrected_in="V18">
 A satellite constellation carrying conventional (non-nuclear) missile payloads capable of
 striking any point on Earth in under 45 minutes. Technically feasible with current
 off-the-shelf technology. Cost roughly equivalent to one aircraft carrier for global coverage.
@@ -1196,7 +1200,7 @@ fact; this article commits in real time, with reasoning chains, before resolutio
 
 ## V8 New Terms
 
-<entry term="Three Orders (Warriors / Priests / Merchants)" coined_in="sol-052" type="SoL">
+<entry term="Three Orders (Warriors / Priests / Merchants)" coined_in="sol-052" first_in="sol-011d" developed_in="sol-a052 sol-a073 sol-a120 sol-101" type="SoL" corrected_in="V18">
 A reorganization of societal function around three orders, reinterpreting the Ancien
 Régime's three estates (Clergy/Nobility/Tiers État) for digital culture:
 Warriors: incarnate ideas into physical reality — executive function, force, technology
@@ -1237,7 +1241,7 @@ extreme deviation from the mean (Trump/Musk), producing a bimodal landscape with
 ground. Genuine leadership (vision that transforms reality) only survives at the extremes.
 </entry>
 
-<entry term="Midwit Era" coined_in="sol-000l" type="Adapted">
+<entry term="Midwit Era" coined_in="sol-000l" developed_in="sol-a040" type="Adapted">
 The specific product of social media reflexivity: a population that observes itself through
 the reactions of others (likes, retweets) without editorial filter or hierarchy, producing
 "a strange kind of self-awareness without full consciousness." By raw numbers, midwits
@@ -1477,7 +1481,7 @@ power has moved from identifiable state institutions to the invisible architectu
 platform decisions. "Free speech is corralled by forces that are felt rather than seen."
 </entry>
 
-<entry term="Deep Tech Replacing Deep State" coined_in="sol-053" type="SoL">
+<entry term="Deep Tech Replacing Deep State" coined_in="sol-053" first_in="sol-a099" developed_in="sol-a103 sol-061" type="SoL" corrected_in="V18">
 The inversion of Mao's revolutionary paradigm: where the guerrilla moved amongst peasants
 as a fish in the sea, the 21st-century revolutionary moves within elite tech infrastructure
 as an algorithm in a platform. "Revolutions now start within the elite class." A digital
@@ -1736,9 +1740,7 @@ The Silicon Dome is not a sudden discovery but a 4-year progressive naming of a 
 was functionally understood since 2022. See: sol-003b, sol-013e, sol-042, sol-043, sol-053.
 </entry>
 
-</content>
 
-</document>
 
 ---
 
@@ -2145,3 +2147,622 @@ direct statement of the corpus's open question: "are we going to rest inside a b
 reality while dust covers everything, or is the box going to be smashed? And if so, by what?"
 </entry>
 
+## V17 New Terms (sol-103 to sol-106, November 2026)
+
+<entry term="Church of the Normal Distribution" coined_in="sol-103" type="SoL" added_in="V17">
+The cultural regime in which statistical machines (AIs) become the arbiters of expression, pulling all production towards the mean and treating outliers — including genius — as noise. Extends "the road to hell is paved with statistics" (sol-000c, sol-085).
+</entry>
+
+<entry term="Killer of Tails" coined_in="sol-103" type="SoL" added_in="V17">
+AI's double effect on a distribution of quality: it removes the bad left tail and chokes the brilliant right tail ("AI will erase the next Shakespeare"), levelling culture like a glacier.
+</entry>
+
+<entry term="Global Funnel" coined_in="sol-103" type="SoL" added_in="V17">
+Digital culture as a funnel narrowing output towards the average; complements the horizontal filter (ensemble average replacing the time filter) of sol-001. Revision of sol-001: "producing" joins writing, publishing, modifying, updating and spreading among the (almost) marginally free properties of information.
+</entry>
+
+<entry term="Placeholder Hypothesis" coined_in="sol-104" type="SoL" added_in="V17">
+Reversal of Laplace's "I had no need of that hypothesis": AI is treated as the new God outside of which no hypothesis is needed, yet it is "the demon at industrial scale" (Descartes). The seat of the epistemic guarantor is empty and a placeholder fills it for now.
+</entry>
+
+<entry term="AImemegate" coined_in="sol-104" type="SoL" added_in="V17">
+An influence operation run through AI-generated cinematic memes, on the model of the Steele dossier's unfalsifiable "pee tape" allegation; applied by the author to the Jensen Huang affair (Nov 2026).
+</entry>
+
+<entry term="Kerckhoffs Scale / Kerckhoffs Civilization" coined_in="sol-105" type="SoL" added_in="V17">
+A scale of civilisations by the scope and visibility of public decision-making, modelled on Kerckhoffs's cryptographic principle (public algorithm, secret key): 0 tribe, 1 city, 2 nation-state, 3 supranational, 4 global digital society. At level 4 the theatre of power is public while the key stays with insiders — a performative contradiction for democracy. AI black boxes may be a further step. Compare the Kardashev discussion in sol-097.
+</entry>
+
+<entry term="Pushlack" coined_in="sol-106" type="SoL" added_in="V17">
+The structural lack of pushback in AI answers (and in media relaying institutions): the first answer reproduces the consensus framing; correction requires costly, sustained pushback, and the model yields reluctantly. A unique event is the ultimate outlier and is smoothed into the mean (sol-103).
+</entry>
+
+<entry term="First-Answer Syndrome" coined_in="sol-106" type="SoL" added_in="V17">
+Successor of the search engine's first-page syndrome: the first answer of an AI is taken as gospel. Because one prompt yields one answer, grooming AI training data (especially where data are rare) is more powerful than gaming search rankings.
+</entry>
+
+## V18 Archive Terms (sol-a001 to sol-a132, March 2020 – March 2026)
+
+Terms coined (or borrowed and redefined) in the archive posts integrated in V18, in chronological order of the file that coins them.
+
+<entry term="Pancake Thinkers" coined_in="sol-a001" type="SoL" added_in="V18">
+People who apply linear (or pet) mathematical models to problems they do not fit and cannot revise them because "mathematics don't lie".
+</entry>
+
+<entry term="Herd Conformity" coined_in="sol-a002" type="SoL" added_in="V18">
+Synchronised uniformity of opinions produced by instantaneous, global networks, as opposed to herd immunity.
+</entry>
+
+<entry term="Go-backers / Swingers" coined_in="sol-a003" type="SoL" added_in="V18">
+The two post-COVID camps: those who want to return to the old normal vs those who use the crisis to implement prior utopias.
+</entry>
+
+<entry term="Great Wall of China Effect" coined_in="sol-a004" type="SoL" added_in="V18">
+Discouragement produced by knowing the full scale of a task and the world-level competition it implies.
+</entry>
+
+<entry term="Deflationary State of Mind" coined_in="sol-a004" type="SoL" added_in="V18">
+Decision paralysis caused by the expectation of ever more data.
+</entry>
+
+<entry term="Distributed Kafka Complex" coined_in="sol-a005" type="SoL" added_in="V18">
+The condition in which every user is permanently on trial before everyone, inducing protective conformity.
+</entry>
+
+<entry term="Xerxes Digital Complex / Xerxes Temptation" coined_in="sol-a006" type="SoL" added_in="V18">
+The tendency, amplified by frictionless digital magic, to treat the objective world as if it obeyed the will, and to punish it (scapegoats) when it does not.
+</entry>
+
+<entry term="Digital Distributed Solipsism" coined_in="sol-a006" type="SoL" added_in="V18">
+Each user's filtered view of the network is taken for the world itself.
+</entry>
+
+<entry term="Perennity of Information" coined_in="sol-a009" type="SoL" added_in="V18">
+Once published, digital information cannot be withdrawn; only new versions can be added.
+</entry>
+
+<entry term="Reader as Final Editor" coined_in="sol-a010" type="SoL" added_in="V18">
+In a decentralised network, responsibility shifts to what each user chooses to download/see.
+</entry>
+
+<entry term="Decoupling Content from Search" coined_in="sol-a012" type="SoL" added_in="V18">
+Architectural principle: hosting of published content should be separated from the engines that select and present it.
+</entry>
+
+<entry term="Leonine Social Media" coined_in="sol-a014" type="SoL" added_in="V18">
+The one-sided contract by which platforms own and police user-generated content they did not produce.
+</entry>
+
+<entry term="Samizdat Point" coined_in="sol-a015" type="SoL" added_in="V18">
+The moment when censorship by private infrastructure becomes total enough that individuals must prepare clandestine-style means of publication and survival.
+</entry>
+
+<entry term="Social Media Content Publishing Protocol" coined_in="sol-a016" type="SoL" added_in="V18">
+Proposed open, decentralised successor of SMTP for signed, timestamped, undeletable social publications; email becomes a particular encrypted case.
+</entry>
+
+<entry term="The End Has No End" coined_in="sol-a017" type="SoL" added_in="V18">
+The disappearance of endings in digital cultural production and conversation.
+</entry>
+
+<entry term="Borderless Culture" coined_in="sol-a017" type="SoL" added_in="V18">
+A culture of perpetually open, unfinished works and conversations.
+</entry>
+
+<entry term="Lamfada Project" coined_in="sol-a018" type="SoL" added_in="V18">
+The author's 2021 proposal for a fully decentralised, pseudonymous, undeletable social media protocol with an internal resource coin (Lámh Fhada, "long arm", epithet of Lugh).
+</entry>
+
+<entry term="Free Publication" coined_in="sol-a019" type="SoL" added_in="V18">
+The digital-era successor of freedom of speech/press, recognising that published content behaves like an idea.
+</entry>
+
+<entry term="Problem of Incarnation" coined_in="sol-a020" type="SoL" added_in="V18">
+The difficulty for purely digital organisations to act in the physical world — dual of the oracle problem (cf. sol-000n).
+</entry>
+
+<entry term="Adnarim Rights" coined_in="sol-a021" type="SoL" added_in="V18">
+Miranda rights spelled backward: in the digital default, every private word is potentially public and usable against you; privacy now requires a positive act.
+</entry>
+
+<entry term="Social Search Engine (SSE)" coined_in="sol-a022" type="SoL" added_in="V18">
+A social network used as a semantic search engine for ideas, combining human interaction and AI recommendation.
+</entry>
+
+<entry term="Inner Borders without Outer Borders" coined_in="sol-a023" type="SoL" added_in="V18">
+The inversion by which digital identity is walled from the inside while open to the whole world.
+</entry>
+
+<entry term="Making Ideas Die" coined_in="sol-a024" type="SoL" added_in="V18">
+The missing digital mechanism equivalent to death and inheritance, needed for cultural transmission.
+</entry>
+
+<entry term="Functional Truths" coined_in="sol-a025" type="SoL" added_in="V18">
+Time-tested, non-scientific knowledge (myths, religions, institutions) whose validity is established by survival across generations rather than by theory.
+</entry>
+
+<entry term="90+% Church" coined_in="sol-a028" type="SoL" added_in="V18">
+Faith that a high percentage equals certainty; precursor of the "Church of the Normal Distribution" (sol-103).
+</entry>
+
+<entry term="Social Contract as Operating System" coined_in="sol-a028" type="SoL" added_in="V18">
+Citizenship reduced to permissions under ever-updated terms of service.
+</entry>
+
+<entry term="Security Mindset" coined_in="sol-a030" type="SoL" added_in="V18">
+Reasoning from a proposed solution to its failure modes under intelligent opposition, as opposed to engineering against neutral nature.
+</entry>
+
+<entry term="Idiocy Paradox" coined_in="sol-a031" type="SoL" added_in="V18">
+The problem of proving a persistent uniqueness (identity) in a changing world; a name is a key without a lock.
+</entry>
+
+<entry term="Proof of Reputation" coined_in="sol-a031" type="SoL" added_in="V18">
+Establishing trustworthiness from history of behaviour without revealing identity.
+</entry>
+
+<entry term="Reputation Red Queen" coined_in="sol-a032" type="SoL" added_in="V18">
+Reputation systems must keep evolving to keep the same function, but not so fast that they become useless.
+</entry>
+
+<entry term="Ostracism as a Service (OaaS)" coined_in="sol-a033" type="SoL" added_in="V18">
+Social media's function of excluding individuals from networks (accounts, payments, infrastructure) as the main enforcement mechanism of agendas.
+</entry>
+
+<entry term="St George Retirement Syndrome" coined_in="sol-a033" type="Borrowed" added_in="V18">
+(borrowed meme) The search for ever smaller dragons once the big ones are slain.
+</entry>
+
+<entry term="Partial Communication" coined_in="sol-a034" type="SoL" added_in="V18">
+Conversation in which non-response is indistinguishable from non-reception (an endless wait), as with a partial function.
+</entry>
+
+<entry term="Empty-Calorie Fame" coined_in="sol-a035" type="SoL" added_in="V18">
+Internet celebrity as attention junk food: appealing, easy, addictive, unhealthy.
+</entry>
+
+<entry term="Social Media Monsters" coined_in="sol-a037" type="SoL" added_in="V18">
+Public figures selected by their capacity to generate engagement rather than by editorial filters.
+</entry>
+
+<entry term="Superposition State" coined_in="sol-a038" type="SoL" added_in="V18">
+A polity whose citizens live interleaved with members of other polities on the same territory, without territorial exclusivity.
+</entry>
+
+<entry term="Governance (as critiqued)" coined_in="sol-a038" type="SoL" added_in="V18">
+[SoL usage] The informal steering of societies by global public-private networks outside formal democratic institutions.
+</entry>
+
+<entry term="Gated Institutional Narrative (GIN)" coined_in="sol-a039" type="Borrowed" added_in="V18">
+(borrowed, Eric Weinstein) The consensus narrative protected by institutions.
+</entry>
+
+<entry term="Negative Morality" coined_in="sol-a040" type="SoL" added_in="V18">
+Morality defined as doing the opposite of absolute evil rather than pursuing the good.
+</entry>
+
+<entry term="Demonic Jacob's Ladder" coined_in="sol-a040" type="SoL" added_in="V18">
+A system linking the smallest individual act (any purchase) to the largest outcome (fixing the planet), e.g. programmable currency with ESG scoring.
+</entry>
+
+<entry term="AI Mental Landscape" coined_in="sol-a041" type="SoL" added_in="V18">
+The uncanny, AI-curated environment in which online perception now takes place.
+</entry>
+
+<entry term="Nudge Society" coined_in="sol-a042" type="SoL" added_in="V18">
+A society whose public conversation is shaped by hidden, constantly changing algorithmic and human nudges.
+</entry>
+
+<entry term="Meta-Manipulation" coined_in="sol-a042" type="SoL" added_in="V18">
+Manipulation of how the story is written (selection/ranking processes), not only of the story's content.
+</entry>
+
+<entry term="Poisoned Straw Man" coined_in="sol-a043" type="SoL" added_in="V18">
+Mixing true information with absurd claims so that any examination of the true part is discredited.
+</entry>
+
+<entry term="AIctivists" coined_in="sol-a043" type="SoL" added_in="V18">
+Actors who use AI-generated fakes (including self-planted ones) to discredit inconvenient real information.
+</entry>
+
+<entry term="Pay to Publish" coined_in="sol-a045" type="SoL" added_in="V18">
+Costly publication as distributed editorial filter and anti-bot measure, preferable to verified identity.
+</entry>
+
+<entry term="Seeing vs Understanding Conflation" coined_in="sol-a050" type="SoL" added_in="V18">
+Treating systems trained on observations of the world as if they understood it.
+</entry>
+
+<entry term="Use Drift (X for Y used for Z)" coined_in="sol-a051" type="SoL" added_in="V18">
+The tendency of digital tools to be repurposed by users, defeating designers' attempts to steer them.
+</entry>
+
+<entry term="Great White Sheet" coined_in="sol-a052" type="SoL" added_in="V18">
+The open, unknown future opened by AI, which doomers fill with their fears.
+</entry>
+
+<entry term="Socialisation of Attention" coined_in="sol-a053" type="SoL" added_in="V18">
+The conditioning of reach/voice on alignment with collective causes, as the digital-era analogue of collectivising means of production.
+</entry>
+
+<entry term="Distributed Coercion" coined_in="sol-a053" type="SoL" added_in="V18">
+Coercion by shame and nudges, scalable down to the individual, replacing centralised violence.
+</entry>
+
+<entry term="Orthospeech" coined_in="sol-a054" type="SoL" added_in="V18">
+Codified correct speech enforced across platforms, the precursor of policing thought itself.
+</entry>
+
+<entry term="D³OS (Double Distributed Denial of Service)" coined_in="sol-a055" type="SoL" added_in="V18">
+Saturating public discussion with free-floating, unattributable claims launched by institutions and amplified by users, so that real issues are denied attention.
+</entry>
+
+<entry term="Global Larsen Effect" coined_in="sol-a056" type="SoL" added_in="V18">
+The feedback loop of AI-produced text read and summarised by AI, at the scale of society.
+</entry>
+
+<entry term="Narrative Interpolation" coined_in="sol-a057" type="SoL" added_in="V18">
+The function — once journalism's, now long-form podcasts' — of connecting micro events with macro narratives.
+</entry>
+
+<entry term="Système D Disappearance" coined_in="sol-a058" type="SoL" added_in="V18">
+The loss of informal workarounds when processes are fully digitised, concentrating power in super-users.
+</entry>
+
+<entry term="Baryonic Keys" coined_in="sol-a059" type="SoL" added_in="V18">
+Physical objects with irreproducible structure providing shared randomness for cryptographic protocols, resistant to purely digital attacks.
+</entry>
+
+<entry term="Outpacing Adaptive Capacity" coined_in="sol-a060" type="SoL" added_in="V18">
+Offensive principle for post-industrial wars: change strategy faster than the adversary can adapt.
+</entry>
+
+<entry term="Morpheus as God of War" coined_in="sol-a060" type="SoL" added_in="V18">
+Influence over perceptions and motivations as the decisive dimension of 21st-century conflict.
+</entry>
+
+<entry term="AIsenberg Uncertainty Principle" coined_in="sol-a062" type="SoL" added_in="V18">
+Conjectured trade-off between an intelligence's self-simulation and its information from interacting with the world.
+</entry>
+
+<entry term="Flattening of the Timeline" coined_in="sol-a063" type="SoL" added_in="V18">
+The loss of hierarchy and perspective when all events arrive as same-sized items in a continuous feed.
+</entry>
+
+<entry term="GeoCorp" coined_in="sol-a064" type="SoL" added_in="V18">
+Large technology firms acting as geopolitical powers that set the agenda for states.
+</entry>
+
+<entry term="Confirmation Jail" coined_in="sol-a066" type="SoL" added_in="V18">
+Information overload plus rewards for speed make pre-conceived narratives the only way to process news.
+</entry>
+
+<entry term="Pinch-and-Zoom Culture" coined_in="sol-a067" type="SoL" added_in="V18">
+Effortless switching between individual detail and global narrative enabled by digital media.
+</entry>
+
+<entry term="Anti-Protocol" coined_in="sol-a069" type="SoL" added_in="V18">
+Raw force, which cannot be reduced to a voluntary protocol and is needed when cooperation breaks down.
+</entry>
+
+<entry term="Code Requires a Machine" coined_in="sol-a069" type="SoL" added_in="V18">
+Principle that protocols (unlike programs) cannot compel; enforcement requires a material substrate of force.
+</entry>
+
+<entry term="Permanent Epiphany" coined_in="sol-a070" type="SoL" added_in="V18">
+Continuous succession of instant moral revelations around news events, each freezing an interpretive frame.
+</entry>
+
+<entry term="Distributed Power" coined_in="sol-a071" type="SoL" added_in="V18">
+Power as an emergent property of interactions between tech companies, institutions and swarms, rather than located in branches of government.
+</entry>
+
+<entry term="Lost Decoherence" coined_in="sol-a072" type="SoL" added_in="V18">
+The disappearance of the journalistic "measurement" that once synchronised society around shared events.
+</entry>
+
+<entry term="Poly-Monism" coined_in="sol-a072" type="SoL" added_in="V18">
+Coexistence of apparent fragmentation of publics with deep uniformity produced by common algorithmic infrastructure.
+</entry>
+
+<entry term="Four Tiers (Warriors, Priests, Merchants, Clerks)" coined_in="sol-a073" type="SoL" added_in="V18">
+The author's functional typology of social action relative to the ideas/objects divide; extends the three orders of sol-011d / sol-052 and is reused in sol-101 (four tiers and four complexes).
+</entry>
+
+<entry term="Ubairbnbfication" coined_in="sol-a073" type="SoL" added_in="V18">
+The elimination of clerical middlemen by digital platforms that intermediate directly between merchants and customers.
+</entry>
+
+<entry term="Reluctant Dualism" coined_in="sol-a073" type="SoL" added_in="V18">
+Pragmatic acceptance that ideas and objects are distinct realms, interacting through observation and will.
+</entry>
+
+<entry term="Dogmarvatism" coined_in="sol-a074" type="SoL" added_in="V18">
+Digital-age dogmatism born of frictionless access to texts, treating precooked knowledge as timeless truth.
+</entry>
+
+<entry term="Virtual Twin of War" coined_in="sol-a074" type="SoL" added_in="V18">
+The online moral battlefield that accompanies and shapes physical war.
+</entry>
+
+<entry term="Due Processed" coined_in="sol-a075" type="SoL" added_in="V18">
+Algorithmic sanction carried out before any appeal can matter, mimicking the vocabulary of due process.
+</entry>
+
+<entry term="Reach Is Speech" coined_in="sol-a075" type="SoL" added_in="V18">
+Principle that controlling distribution is a form of censorship once reach approaches zero.
+</entry>
+
+<entry term="Zizo (Zoom In, Zoom Out)" coined_in="sol-a076" type="SoL" added_in="V18">
+Epistemic practice of checking a narrative at several scales, from lived experience to aggregate statistics.
+</entry>
+
+<entry term="Bat Echolocation of Censorship" coined_in="sol-a077" type="SoL" added_in="V18">
+Inferring the boundaries of permitted speech from where a system returns nothing.
+</entry>
+
+<entry term="AIfacturing Dissent" coined_in="sol-a077" type="SoL" added_in="V18">
+Inversion of Chomsky's Manufacturing Consent: networks and AI generate fragmented disagreement on reality itself.
+</entry>
+
+<entry term="Web of Revelations" coined_in="sol-a078" type="SoL" added_in="V18">
+Fragmented, audience-tailored received truths that replace shared narratives and foreclose debate.
+</entry>
+
+<entry term="Pre-bunking as Pre-crime" coined_in="sol-a078" type="SoL" added_in="V18">
+Shaping the terms of debate in advance so that some opinions are rejected unexamined.
+</entry>
+
+<entry term="Operation Thwart Speed" coined_in="sol-a079" type="SoL" added_in="V18">
+Throttling the timing of interactions (delays) as an invisible means of controlling virality.
+</entry>
+
+<entry term="Coordination Is the New Edition" coined_in="sol-a080" type="SoL" added_in="V18">
+Thesis that in digital culture the key institutional function shifts from editorial gatekeeping to enabling cooperation.
+</entry>
+
+<entry term="Inverted Digital Markets" coined_in="sol-a080" type="SoL" added_in="V18">
+In virtual space, information is abundant and the scarce resource is its use, inverting the logic of price-signal markets.
+</entry>
+
+<entry term="Demopoly" coined_in="sol-a081" type="SoL" added_in="V18">
+The loss of the state's monopoly over the official recording of reality (identity, statistics), now open to private and distributed actors.
+</entry>
+
+<entry term="Rainbow Attack (political)" coined_in="sol-a082" type="SoL" added_in="V18">
+Steering all political discussion through a fixed, precomputed set of themes through which every issue is read.
+</entry>
+
+<entry term="Elections as Dissensus Points" coined_in="sol-a083" type="SoL" added_in="V18">
+In low-trust systems, elections become moments of maximal disagreement about the result rather than consensus.
+</entry>
+
+<entry term="Unburdened by the Past" coined_in="sol-a084" type="SoL" added_in="V18">
+The digital paradox of perfect records and no felt obligation of consistency with them.
+</entry>
+
+<entry term="Zoomable Text" coined_in="sol-a085" type="SoL" added_in="V18">
+A text navigable across levels of detail like a digital map — the form the author seeks for essays.
+</entry>
+
+<entry term="Authorization to Think" coined_in="sol-a086" type="SoL" added_in="V18">
+Extension of ABC to cognition: positions become sayable only once institutional media collectively "authorise" them.
+</entry>
+
+<entry term="Netizen (critical sense)" coined_in="sol-a087" type="SoL" added_in="V18">
+A network member whose voice depends on compliance with approved narratives, as opposed to the citizen as source of legitimacy (later reused positively as "netizenship", sol-a092).
+</entry>
+
+<entry term="Informational Isotropy" coined_in="sol-a087" type="SoL" added_in="V18">
+Principle that information should flow symmetrically between participants (if you can see me, I can see you), proposed as a digital-era right.
+</entry>
+
+<entry term="Residents vs Migrants" coined_in="sol-a087" type="SoL" added_in="V18">
+Distinction between those who invest across generations in a place and those who move through it, proposed as basis for political rights.
+</entry>
+
+<entry term="Eventual Consistency of Truth" coined_in="sol-a090" type="SoL" added_in="V18">
+Societies converge on truth over time, not instantly; the belief that they converge is a shared religious axiom.
+</entry>
+
+<entry term="Society of the Debacle" coined_in="sol-a091" type="SoL" added_in="V18">
+Post-spectacle stage where technology lets individuals and groups permanently avoid confronting reality's verdicts.
+</entry>
+
+<entry term="Netizenship (proposal)" coined_in="sol-a092" type="SoL" added_in="V18">
+Political membership conditioned on long-term, intergenerational investment in a place, as stability anchor for digital societies.
+</entry>
+
+<entry term="Plasticity of the Past" coined_in="sol-a092" type="SoL" added_in="V18">
+Malleability of collective memory under AI-curated news cycles.
+</entry>
+
+<entry term="Siseneg" coined_in="sol-a093" type="SoL" added_in="V18">
+Genesis spelled backward: digital inversions of founding narratives (exodus without adventure).
+</entry>
+
+<entry term="Orbital Kinetic Bombardment" coined_in="sol-a094" type="SoL" added_in="V18">
+Weapon concept ("rods from God") delivering inert masses from orbit; used by the author to rethink deterrence and sovereignty.
+</entry>
+
+<entry term="Words/Swords Reunification" coined_in="sol-a096" type="SoL" added_in="V18">
+The possibility that orbital strike systems restore the lost synchrony between information speed and force projection.
+</entry>
+
+<entry term="Peak People / G 1:28 People" coined_in="sol-a098" type="SoL" added_in="V18">
+Degrowth-oriented constituencies vs growth/expansion-oriented ones (after Genesis 1:28), proposed as the main political divide.
+</entry>
+
+<entry term="Five-Bit Political Compass" coined_in="sol-a099" type="SoL" added_in="V18">
+Typology of digital-era political positions along five binary axes (DG, LG, SK, RR, RA).
+</entry>
+
+<entry term="DDoS on Common Sense" coined_in="sol-a100" type="SoL" added_in="V18">
+Saturating attention with dramatic, open-ended, polarising events so that no time remains for reflection.
+</entry>
+
+<entry term="Narrator Fallacy" coined_in="sol-a101" type="SoL" added_in="V18">
+Treating the curated online flow of events as an authored story requiring an explanation.
+</entry>
+
+<entry term="Technopopulism" coined_in="sol-a103" type="SoL" added_in="V18">
+Alliance of tech leaders and digitally synchronised popular swarms against bureaucratic institutions.
+</entry>
+
+<entry term="Syneleusis" coined_in="sol-a104" type="SoL" added_in="V18">
+The twin force of convergence (uniformity within spaces) and divergence (segregation between spaces) produced by algorithmic optimisation and affinity-based gathering.
+</entry>
+
+<entry term="Second Death of God" coined_in="sol-a106" type="SoL" added_in="V18">
+Collapse of the secular moral axiom (anti-Nazism as definition of good) after the decline of religion.
+</entry>
+
+<entry term="Non-Newtonian Culture" coined_in="sol-a107" type="SoL" added_in="V18">
+Society reacting rigidly to sharp shocks and fluidly to slow pressure (developed in Aesop's Reels, sol-077).
+</entry>
+
+<entry term="Woke Centre" coined_in="sol-a109" type="SoL" added_in="V18">
+Establishment position that reduces every issue to a WWII replay and uses the same discussion-stopping tactics as woke left and right.
+</entry>
+
+<entry term="Influencerman" coined_in="sol-a110" type="SoL" added_in="V18">
+The social-media influencer as inverted postman: fluid identity, algorithm-driven, attention-seeking.
+</entry>
+
+<entry term="Strike-then-Wait Doctrine" coined_in="sol-a111" type="SoL" added_in="V18">
+In networked societies, maximise a synchronised surprise strike by allowing time for informational shockwaves before follow-up action.
+</entry>
+
+<entry term="Debt of Legitimacy" coined_in="sol-a114" type="SoL" added_in="V18">
+Accumulated distrust created by institutional lies, eventually "repaid with interest" through blunt, anti-euphemistic politics.
+</entry>
+
+<entry term="Bothism" coined_in="sol-a115" type="SoL" added_in="V18">
+The centrist reflex to treat both sides' actions as symmetric errors, ignoring the asymmetric history.
+</entry>
+
+<entry term="Topological Speech" coined_in="sol-a115" type="SoL" added_in="V18">
+Free speech as a property of a shared social space (a "family"), which dissolves when that space splits.
+</entry>
+
+<entry term="Aircraft Carrier and Banana Test" coined_in="sol-a116" type="SoL" added_in="V18">
+A test of relative scale exposing that generative models and siloed audiences lack a shared frame of proportion.
+</entry>
+
+<entry term="Forced Instantiation" coined_in="sol-a117" type="SoL" added_in="V18">
+The digital-culture compulsion to reduce general claims to a named individual or concrete case, preventing abstract discussion.
+</entry>
+
+<entry term="Leibniz's Nightmare" coined_in="sol-a118" type="SoL" added_in="V18">
+The realisation of Leibniz's calculating dream (the computer) as the proof of its impossibility — the end of Enlightenment's faith in universal explanation.
+</entry>
+
+<entry term="Anticausality" coined_in="sol-a118" type="SoL" added_in="V18">
+Future-directed causation through will, now coordinated at scale by networks.
+</entry>
+
+<entry term="Visibility Iff Existence" coined_in="sol-a119" type="SoL" added_in="V18">
+The implicit social-media axiom that something exists if and only if it is visible online, which drives conspiratorial gap-filling.
+</entry>
+
+<entry term="Fibralism" coined_in="sol-a120" type="SoL" added_in="V18">
+The author's societal ideology for digital civilisation: legitimacy and membership grounded in intergenerational cultural continuity (the fiber) rather than territory.
+</entry>
+
+<entry term="Fiber" coined_in="sol-a120" type="SoL" added_in="V18">
+A long thread of cultural continuity across generations, to which members belong; also alluding to the mathematical fibre.
+</entry>
+
+<entry term="Fibrizen / Fibrizenship" coined_in="sol-a120" type="SoL" added_in="V18">
+Member of a fiber; status earned by multi-generational commitment (typically three generations), hard to acquire and easy to lose.
+</entry>
+
+<entry term="Fibrization / Fibralist Republic" coined_in="sol-a120" type="SoL" added_in="V18">
+Temporal successor-concepts to civilisation and nation-state.
+</entry>
+
+<entry term="EGO (Embedded Growth Obligation)" coined_in="sol-a120" type="Borrowed" added_in="V18">
+(borrowed term, Eric Weinstein) The need of institutions for perpetual growth; fibralism answers with vertical (temporal) growth.
+</entry>
+
+<entry term="Frag Hypothesis" coined_in="sol-a121" type="SoL" added_in="V18">
+Conjecture that recent algorithm changes fragment the global conversation into individually optimised local extrema, reducing users' collective agency.
+</entry>
+
+<entry term="Trouple of the Real" coined_in="sol-a122" type="SoL" added_in="V18">
+AI as a third-order copy of reality (after photography and film), extending Rosset's "double".
+</entry>
+
+<entry term="Polanyian Fence" coined_in="sol-a122" type="SoL" added_in="V18">
+Tacit, unstated community boundaries online (e.g. TPOT) that are known without being said.
+</entry>
+
+<entry term="Mirror-Maze Platform" coined_in="sol-a123" type="SoL" added_in="V18">
+Social media as a maze of shape-shifting, truth-distorting mirrors of the self.
+</entry>
+
+<entry term="Backward Serendipity" coined_in="sol-a126" type="SoL" added_in="V18">
+The disappearance of chance when every feed is computed from the user's own past behaviour.
+</entry>
+
+<entry term="Generational Assemblies" coined_in="sol-a127" type="SoL" added_in="V18">
+Law-making spread over three generations (propose / discuss / vote) to prevent self-interested change.
+</entry>
+
+<entry term="Semi-Open Society" coined_in="sol-a127" type="SoL" added_in="V18">
+A society open to integration only through slow, multi-generational commitment, with explicit political tiers.
+</entry>
+
+<entry term="Local Survivability Principle (LSP)" coined_in="sol-a128" type="SoL" added_in="V18">
+Each fibralist community must secure essential material needs locally enough to survive shocks and blockades.
+</entry>
+
+<entry term="Dunbar Hierarchy Levels (DHL)" coined_in="sol-a128" type="SoL" added_in="V18">
+Scale levels at successive powers of Dunbar's number (150), first used for social media (sol-024e) and here as the skeleton of fibralist institutions.
+</entry>
+
+<entry term="Synchronized Symphony" coined_in="sol-a129" type="SoL" added_in="V18">
+Simultaneous but divergent reactions of many swarms to a single event, reality serving as a semantics-free tick.
+</entry>
+
+<entry term="What/Why Split" coined_in="sol-a130" type="SoL" added_in="V18">
+Division of the information space between free, abundant "whats" (raw footage) and the commentary "whys" that make up most of the conversation.
+</entry>
+
+<entry term="Infinite Aesthetic Confirmation" coined_in="sol-a130" type="SoL" added_in="V18">
+A stage beyond fake news where rendered imagery confirms each audience's expectations regardless of facts.
+</entry>
+
+<entry term="Social Media Word" coined_in="sol-a131" type="SoL" added_in="V18">
+The digital word, between speech and writing: persistent yet mutable, endlessly recontextualised.
+</entry>
+
+<entry term="Word War" coined_in="sol-a131" type="SoL" added_in="V18">
+Conflict in which naming (refusing or extending the word "war") is itself a central battlefield.
+</entry>
+
+## V18 Genealogy corrections
+
+<entry term="V18 genealogy summary" type="SoL_note" added_in="V18">
+Integrating the archive changes several "first appearance" claims of earlier versions:
+(1) The Three Orders appear in sol-011d (Dec 2022) and sol-a052 (May 2023); the FOUR tiers (Warriors,
+Priests, Merchants, Clerks) are introduced in sol-a073 "Towards a Digital Society Manifesto – Part 1"
+(28 Dec 2023), reused in sol-a120 (Fibralist Manifesto, Nov 2025) and sol-101 (Nov 2026).
+(2) "The End Has No End" is sol-a017 (Mar 2021); sol-063 explicitly revisits it.
+(3) Baryonic keys are proposed in sol-a059 (Aug 2023); sol-102 (Nov 2026) develops Baryonic Trust.
+(4) Orbital kinetic bombardment is first analysed in sol-a094 / sol-a096 (Nov–Dec 2024), before
+sol-026 and sol-027.
+(5) Deep tech vs deep state is named in sol-a099 (Jan 2025) and sol-a103 (Feb 2025), before sol-053.
+(6) Fibralism is founded on the Substack in sol-a120 (2 Nov 2025); its seeds are "Superposition State"
+(sol-a038, Sept 2022: fibers interacting on one territory) and netizenship (sol-a092, Nov 2024).
+(7) The "statistics as false idol" thread starts with Pancake Thinkers (sol-a001, Mar 2020, the
+earliest text of the corpus) and the "90+% Church" (sol-a028, Dec 2021), before sol-000c.
+(8) The Lamfada protocol (sol-a018, Apr 2021) is the first constructive proposal of the corpus.
+(9) Percolation as model of synchronised strikes (sol-006, Oct 2024) is confirmed empirically in
+sol-a111 (June 2025).
+(10) The Aircraft Carrier and the Banana test is sol-a116 (Sept 2025); Leibniz's Nightmare is sol-a118
+(Oct 2025), source of fib-001.
+</entry>
+
+</content>
+</document>

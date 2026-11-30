@@ -14,6 +14,8 @@
     <prerequisite>sol-005</prerequisite>
     <related_to>sol-015</related_to>
     <related_to>sol-008</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a096</related_to>
   </relations>
 
   <key_concepts>

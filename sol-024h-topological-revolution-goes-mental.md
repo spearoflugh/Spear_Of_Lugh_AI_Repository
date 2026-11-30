@@ -18,6 +18,12 @@
     <related_to>sol-039</related_to>
     <related_to>sol-042</related_to>
     <related_to>sol-049</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a050</related_to>
+    <related_to>sol-a067</related_to>
+    <links_to>sol-000d</links_to>
+    <links_to>sol-000h</links_to>
+    <links_to>sol-002</links_to>
   </relations>
 
   <key_concepts>
@@ -76,7 +82,7 @@
 
 New information technologies are generating a cultural revolution. As we are living through it, it is hard to discern its features. One of them is the change in what we consider *close to us*. This transformation of the notion of neighborhood comes from the fact that instantaneous global communication abilities have more or less erased natural obstacles. Anyone can directly talk, even have a video call, to anyone on earth. I called this the *The Topological revolution*
 
-[Linked post: The Topological Revolution]
+[Linked post: The Topological Revolution → sol-002]
 
 Generative AIs are at the origin of another topological revolution: in the mental space. This other topological revolution  might be even more destabilizing than the topological revolution in the acquaintance space.
 
@@ -92,7 +98,7 @@ Believe it or not, it is more or less the same thing that Generative AI are doin
 
 There is another dimension on which AIs operate: they learn by ingesting material created by humans. This is why Grok bears great promises with relation to chat GPT in my opinion. As I remarked earlier, the only part of the internet where new fresh human material is available are the social media:
 
-[Linked post: Miranda Warning]
+[Linked post: Miranda Warning → sol-000h]
 
 Grok feeds on Twitter. This it is closer to "what people think" than models built on the internet. Typically those internet models gather news articles. I am not even touching on the bias issues (there is enough material for many Ph. D.s). But it looks sensible to think that Grok is going to capture the zeitgeist much faster because X users are not going through the editorial filter of news articles.
 

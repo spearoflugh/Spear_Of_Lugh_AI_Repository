@@ -19,6 +19,14 @@
     <related_to>sol-035</related_to>
     <related_to>sol-059</related_to>
     <related_to>sol-060</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a045</related_to>
+    <related_to>sol-a047</related_to>
+    <related_to>sol-a051</related_to>
+    <related_to>sol-a058</related_to>
+    <related_to>sol-a062</related_to>
+    <related_to>sol-a095</related_to>
+    <links_to>sol-a045</links_to>
   </relations>
 
   <key_concepts>
@@ -58,7 +66,7 @@
     <item status="CHECKED">Published 2026-05-21 (Substack export); real-world claims checked by web search on 2026-11-10. Statuses: VERIFIED / CORRECTION (author or metadata error) / UNVERIFIED / NOTE.</item>
     <item status="VERIFIED">In mid-May 2026 X limited free/unverified accounts to 50 posts and 200 replies per day, with further caps on DMs.<source>https://www.androidheadlines.com/2026/05/x-limits-unverified-free-accounts-daily-posts-replies.html</source></item>
     <item status="VERIFIED">In 2023 Osama bin Laden's 2002 "Letter to America" went viral on TikTok.</item>
-    <item status="NOTE">The author says he discussed the bot problem "three years ago" — the post "On the Internet, Nobody Knows you are a Human" (March 2023), not in this repository.</item>
+    <item status="NOTE">The author says he discussed the bot problem "three years ago" — the post "On the Internet, Nobody Knows you are a Human" (March 2023), now sol-a045.</item>
   </fact_check>
 </metadata>
 

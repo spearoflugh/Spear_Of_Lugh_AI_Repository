@@ -18,6 +18,12 @@
     <related_to>sol-025</related_to>
     <related_to>sol-032</related_to>
     <related_to>sol-001</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a091</related_to>
+    <related_to>sol-a124</related_to>
+    <related_to>sol-a129</related_to>
+    <links_to>sol-000p</links_to>
+    <linked_from>sol-a124</linked_from>
   </relations>
 
   <key_concepts>
@@ -74,7 +80,7 @@ I have no final interpretation of both events. As a matter of fact I have stoppe
 
 The subprime mortgage crisis of 2008 can be summarized as follows: loans were given to people who could not afford them, then those loans were mixed together with other loans of better quality producing a financial product ranked as very good by the rating agencies. Something a like a layered burger in which some layers are made of shit but that is overall rated as a fine quality food. Each *disposable story* is like one of those financial product. Everything appears great until the first bump in the road. Lehman Brothers collapsed on 15th of September 2008 when reality hit the fan. It is an improved and systematized version of what I called “the politics of the lighting rod”:
 
-[Linked post: The politics of the lightning rod]
+[Linked post: The politics of the lightning rod → sol-000p]
 
 Lets unpack first how the disposable stories are built. We will contemplate what are their function later.
 

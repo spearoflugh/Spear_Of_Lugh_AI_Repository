@@ -20,6 +20,25 @@
     <related_to>sol-000b</related_to>
     <related_to>sol-000d</related_to>
     <related_to>sol-021</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a010</related_to>
+    <related_to>sol-a015</related_to>
+    <related_to>sol-a028</related_to>
+    <related_to>sol-a029</related_to>
+    <related_to>sol-a031</related_to>
+    <related_to>sol-a040</related_to>
+    <related_to>sol-a053</related_to>
+    <related_to>sol-a086</related_to>
+    <linked_from>sol-000n</linked_from>
+    <linked_from>sol-003b</linked_from>
+    <linked_from>sol-010c</linked_from>
+    <linked_from>sol-049</linked_from>
+    <linked_from>sol-064</linked_from>
+    <linked_from>sol-078</linked_from>
+    <linked_from>sol-a028</linked_from>
+    <linked_from>sol-a031</linked_from>
+    <linked_from>sol-a040</linked_from>
+    <linked_from>sol-a086</linked_from>
   </relations>
 
   <key_concepts>

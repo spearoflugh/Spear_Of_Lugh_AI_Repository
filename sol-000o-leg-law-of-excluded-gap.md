@@ -18,6 +18,12 @@
     <related_to>sol-000b</related_to>
     <related_to>sol-000c</related_to>
     <related_to>sol-013b</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a001</related_to>
+    <related_to>sol-a025</related_to>
+    <related_to>sol-a027</related_to>
+    <related_to>sol-a046</related_to>
+    <related_to>sol-a048</related_to>
   </relations>
 
   <key_concepts>
@@ -62,7 +68,7 @@
   </fibralist_connection>
   <fact_check version="V16" checked="2026-11-10">
     <item status="CHECKED">Date checked against the Substack export (published 2020-04-22); content block replaced by the verbatim post text.</item>
-    <item status="CORRECTION">Previous versions called LEG "the earliest article in the corpus". Dates from the Substack export: sol-000b (13 Apr 2020) and sol-001 (16 Apr 2020) are earlier; the earliest post of the archive is "Pancake Thinkers" (28 Mar 2020, not in this repository).</item>
+    <item status="CORRECTION">Previous versions called LEG "the earliest article in the corpus". Dates from the Substack export: sol-000b (13 Apr 2020) and sol-001 (16 Apr 2020) are earlier; the earliest post of the archive is "Pancake Thinkers" (28 Mar 2020, now sol-a001).</item>
     <item status="VERIFIED">Gödel's incompleteness theorems (1931) and Turing's halting problem (1936) are correctly dated.</item>
   </fact_check>
 </metadata>

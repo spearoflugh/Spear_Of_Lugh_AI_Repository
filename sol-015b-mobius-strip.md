@@ -19,6 +19,10 @@
     <related_to>sol-022</related_to>
     <related_to>sol-052</related_to>
     <related_to>sol-046</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a083</related_to>
+    <related_to>sol-a090</related_to>
+    <links_to>sol-009</links_to>
   </relations>
 
   <key_concepts>
@@ -92,7 +96,7 @@ Every resemblance with recent election cycles is not by accident. The infinite c
 
 The internet social media environment is strange because there are not really "behind the scene" anymore. Everything appears as being visible, just like there is only one  side of the Möbius Strip. There is no other side of the story anymore: news stories are fact checked to death. Yet it looks like there are invisible forces at play. I wrote about that subject in a preceding post:
 
-[Linked post: Relativity, Truth and Social Media]
+[Linked post: Relativity, Truth and Social Media → sol-009]
 
 The discrepancies between what is said and reality seem to get larger by the day. How did we end up in an universe where anything doesn’t make any sense anymore?
 

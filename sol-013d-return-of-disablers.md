@@ -17,6 +17,11 @@
     <related_to>sol-028</related_to>
     <related_to>sol-036</related_to>
     <related_to>sol-040</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <links_to>sol-000g</links_to>
+    <links_to>sol-004</links_to>
+    <links_to>sol-005</links_to>
+    <links_to>sol-007</links_to>
   </relations>
 
   <key_concepts>
@@ -79,7 +84,7 @@
 
 The recent blaze in Hawaii is a tragedy of epic proportions and it is still evolving. At the time of writing the death count is still 115 deaths. God only knows what the accurate numbers will turn out to be. This tragedy and its aftermaths are a new striking illustration of the inability of past institutions to function properly in a digitized society. I already posted about this subject.
 
-[Linked post: The Disablers]
+[Linked post: The Disablers → sol-004]
 
 You can read the post before continuing. The TLDR is that nation-states, in this early XXI°, are failing to provide thus they have switched to restrain and to prevent (in the name of safety). The question of how is it going to unfold in the proximate future has not yet really clear answers. A possible answer that I mentionned was the development of private based organizations that work globally, and that were driven by religious faith (as it is the last social glue that could work on a global scale). I gave the example of what happened during the Afghan debacle and mentioned private based operations to save people from getting enslaved, and worse, by the Taliban. Noting that the US state department actively undermined such efforts…
 
@@ -101,7 +106,7 @@ Kerberos was not a dog keeping the entrance of hell. He was wearing a shiny unif
 
 I haven’t escaped out of the world and like everyone I have listened to “Rich Men North or Richmond”. This simple song with three dogs, a guitar and a weird looking guy in his backyard  has been seen more than 50 millions times in less than two weeks. This is the poster child of what “viral” means. Has it been boosted by the algo? I don’t know and who really cares? There are zillions of video of “reactions” to the song. It is a genre in itself. I have spent few hours looking at them. This is a totally “social media” oriented thing by the way. Part of this is this is an extension of the selfie’s society, or the modern version of Dorian Gray’s picture.
 
-[Linked post: Dorian Gray's Selfie]
+[Linked post: Dorian Gray's Selfie → sol-000g]
 
 But there is much more to it. And it is directly linked to the subject of this post. As I mentioned in the original post about the “Disablers”, Oliver Anthony is single handedly delivering truths more brillantly and in a more compelling way than all the mass media and politicians united. Rolling Stones may cry harder the king is naked. In the Rolling Stone magazine you have this line “and even appears to allude to Jeffrey Epstein”. How dumb are they pretending to be? How stupid do they think their audience is? There is this inescapable elegance in Oliver Anthony’s performance: He tells things straight while his haters cannot do it straight. They have to use circumlocutions. It appears like they are stuck behind a glass while the beard guy can talk to us directly.
 

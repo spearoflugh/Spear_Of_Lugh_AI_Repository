@@ -20,6 +20,8 @@
     <related_to>sol-024e</related_to>
     <related_to>sol-025</related_to>
     <related_to>sol-046</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <links_to>sol-002</links_to>
   </relations>
 
   <key_concepts>
@@ -84,7 +86,7 @@
 
 There were not of lot of options in the 19th century England when the family finances were shaky and you had five daughters. Your whole life turned around how to marry them efficiently. Pride and Prejudice is a world renown novel, and later movie, exploring this scenario. Today, on a world stage, we are facing another scenario where external factors have a direct impact into our daily lives. During all of human history we had no choice but to live with our geographical neighbors. Nowadays, thanks to the combination of information technologies and modern transportation systems, it is no longer the case. You can choose who are your neighbors based on a virtual geography: the narratives that you like for instance. Try looking at the news on BlueSky versus X for instance. The liberation of the last Israeli’s hostages is telling, you are going to watch two totally different movies. On the other hand, with a world so thoroughly connected,  you would have hard times to find discussions about digital ID, chat control or migration policies for instance. We see the end result, for instance a vote, or the rise of immigrants, but those subjects are never explicitly discussed during electoral campaigns. In the 70s we had the choice of the policies, at least that was the promise of democracy, but not of our neighbors. Things changed. This is at the heart of what I call “The topological Revolution”
 
-[Linked post: The Topological Revolution]
+[Linked post: The Topological Revolution → sol-002]
 
 This inversion is an unexpected aftermaths of the topological revolution. It is the subject of this piece: choice and necessity have been swapped for one another.
 

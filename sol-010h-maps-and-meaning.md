@@ -21,6 +21,11 @@
     <related_to>sol-019</related_to>
     <related_to>sol-024h</related_to>
     <related_to>sol-045</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a004</related_to>
+    <related_to>sol-a067</related_to>
+    <related_to>sol-a076</related_to>
+    <links_to>sol-a017</links_to>
   </relations>
 
   <key_concepts>
@@ -131,7 +136,7 @@ Social media changes that.
 
 I already thought about that: namely that internet communication is something like the end of the end:
 
-[Linked post: The End has no End]
+[Linked post: The End has no End → sol-a017]
 
 But there is more to what I had in mind. The ongoing conversations on social media has new and interesting properties. This idea of being able to zoom/dezoom is exactly what takes place in the different format in which you can publish things on the internet. The first example that comes to mind is the Twitter/Substack dynamics. At least when they were not waging war on one another. The idea of having different levels to hold a conversation is very natural: from a tweet to an article, passing by a complete substack devoted to a particular subject (like this one). The time frame of the discussion is also more gradual : you can have direct interactions (like in Twitter spaces) or very polished rebuttals.
 

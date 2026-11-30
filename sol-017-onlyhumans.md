@@ -15,6 +15,12 @@
     <related_to>sol-037</related_to>
     <related_to>sol-011</related_to>
     <related_to>sol-012</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a003</related_to>
+    <related_to>sol-a085</related_to>
+    <related_to>sol-a124</related_to>
+    <links_to>sol-a041</links_to>
+    <linked_from>sol-a124</linked_from>
   </relations>
 
   <key_concepts>
@@ -79,7 +85,7 @@ The 30 thousands feet view would be something like: instead of doing things you 
 
 I am not going to talk about the uncanny valley effect here. I think my first writings on this effect are still holding the test of time (read it if you are interested in recent AI history, it was what 3 years ago ? something like an eternity today)…
 
-[Linked post: The Social Media Mental Landscape]
+[Linked post: The Social Media Mental Landscape → sol-a041]
 
 I am rather focusing on the effects of guiding an AI to produce. Beyond the debate about the nature of production, I am thinking about the journey. You can reach the top of a mountain using an helicopter or hiking. At the end of the journey you will stand at the top of the mountain. Even when the top remains the same, actually it is not the same “you” that will be there. One of the reasons that I am spending time to write is to rehash things by myself. As humans we need stories to understand the world. I don’t really trust the stories that the legacy media tells anymore. On the other hand the social media are not very efficient at delivering stories. News pieces are linked together in a TL, which is basically an AI production… And if you try to recall what you read yesterday on social media you will find yourself very confused. Because social media don’t build a coherent story out of the small posts it agglomerates in a TL.
 

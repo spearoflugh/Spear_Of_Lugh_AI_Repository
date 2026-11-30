@@ -24,6 +24,8 @@
     <related_to>sol-039</related_to>
     <related_to>sol-040</related_to>
     <sequel>sol-057</sequel>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <links_to>sol-a118</links_to>
   </relations>
 
   <key_concepts>

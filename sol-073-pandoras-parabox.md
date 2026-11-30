@@ -18,6 +18,15 @@
     <related_to>sol-057</related_to>
     <related_to>sol-083</related_to>
     <related_to>sol-096</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a068</related_to>
+    <related_to>sol-a085</related_to>
+    <related_to>sol-a110</related_to>
+    <related_to>sol-a130</related_to>
+    <related_to>sol-a132</related_to>
+    <links_to>sol-a032</links_to>
+    <links_to>sol-a129</links_to>
+    <links_to>sol-a132</links_to>
   </relations>
 
   <key_concepts>
@@ -25,7 +34,7 @@
       The first recorded unboxing video (about two decades ago, a Nokia phone, 1:26 long) started a genre whose payload is emotion and "truthiness" rather than information — a symptom of lost eye contact.
     </concept>
     <concept name="Gonzo Structure">
-      Gonzo pornography (late 1980s–1990s: no plot, handheld camera, fourth wall broken, illusion of raw reality) has the same structure as unboxing: in the attention economy, go straight to the action. Both are "ticks without semantics" (from "The Synchronized Symphony", not in this repository): a hook (grandma listening to heavy metal), then pure emotion.
+      Gonzo pornography (late 1980s–1990s: no plot, handheld camera, fourth wall broken, illusion of raw reality) has the same structure as unboxing: in the attention economy, go straight to the action. Both are "ticks without semantics" (from "The Synchronized Symphony", now sol-a129): a hook (grandma listening to heavy metal), then pure emotion.
     </concept>
     <concept name="Pandora's Parabox">
       The physical package fits the exact canvas of the platform: intimate, unique emotions delivered in uniform, standardized doses. For the thinking mind, social media opened Pandora's box: every primal emotion released, sub-verbal content (TikTok dances) eclipsing writing; whether the remaining hope is blessing or curse is unclear.
@@ -78,7 +87,7 @@ If this structure appears equivalent to that of an unboxing video, it is because
 
 **Spear of Lugh**
 
-[Linked post: The Synchronized Symphony]
+[Linked post: The Synchronized Symphony → sol-a129]
 
 Shock value or surprise is used to hook the viewer—think of a “grandma listening to heavy metal” type of hook—and the remaining content is pure emotion, almost entirely devoid of actual information. It goes from racial rage-baiting, to cute pet passing by outrageous food clips.
 

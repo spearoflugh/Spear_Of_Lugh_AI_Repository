@@ -26,6 +26,27 @@
     <related_to>sol-052</related_to>
     <related_to>sol-053</related_to>
     <precursor_to>sol-052</precursor_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a069</related_to>
+    <related_to>sol-a071</related_to>
+    <related_to>sol-a073</related_to>
+    <related_to>sol-a080</related_to>
+    <related_to>sol-a083</related_to>
+    <related_to>sol-a090</related_to>
+    <related_to>sol-a100</related_to>
+    <related_to>sol-a120</related_to>
+    <links_to>sol-011b</links_to>
+    <linked_from>sol-051</linked_from>
+    <linked_from>sol-052</linked_from>
+    <linked_from>sol-054</linked_from>
+    <linked_from>sol-061</linked_from>
+    <linked_from>sol-069</linked_from>
+    <linked_from>sol-a071</linked_from>
+    <linked_from>sol-a073</linked_from>
+    <linked_from>sol-a083</linked_from>
+    <linked_from>sol-a090</linked_from>
+    <linked_from>sol-a100</linked_from>
+    <linked_from>sol-a120</linked_from>
   </relations>
 
   <key_concepts>
@@ -169,7 +190,7 @@ When Elon Musk decided to cut the access to Starlink to the Ukrainian Army - spe
 
 So the powers that be are not “pure” as they used to be: orders were executed in the state apparatus following a clear hierarchical structure. Now the powers that be emerge from the collaboration of different entities. It is not true that the three letters agencies directly give an order: they rather suggest or give hints on what to do but the relation is less asymmetric. Big corp provides new services and are granted special rights (or rather no one is going to bother them on some points in exchange of the collaboration). In this sense they are distributed systems of power. Distributed systems work with protocols : those are rules that have to be observed for the system to work correctly. The meddling with the 2020 election is clear: big corp can kill a story (Hunter Biden laptop) because it was suggested to them that it was a hoax. It had a direct impact on the campaign. Were people sincerely believing that the story that it was a hoax was true ? Actually it is not relevant. They acted as if they believed it was true and it was enough. This example shows that the political institutions have to negotiate with big. corp. They can’t just give orders … or they might lose the next elections. It bears some resemblance with negotiations between sovereign states. At the end of the day when you negotiate with Putin or the Iranian regime you can’t give orders. You have to be able to produce credible threats and credible positive incentives. One direct implication is that the notion of “rule of law” is no longer relevant. Because there is no longer rules to be followed. There are links to what I call “the version of the law”:
 
-[Linked post: The Version of the Law]
+[Linked post: The Version of the Law → sol-011b]
 
 Things become dynamic and evanescent. This raises serious concerns on to how to limit those powers. It is one thing to put check and balances to powers when they are clearly identified, it is another thing when facing distributed powers that be. For instance: when a distributed system is properly crafted, then eliminating few nodes or links won’t break it nor put any meaningful limits to the system. One of the raison d’être of distributed systems is precisely to avoid single points of failure. It means that controlling the reach of a distributed system is a complex thing. More often than not it has to be done dynamically otherwise the network will adapt and circumvent stationary obstacles. In political terms it means that a fixed constitution is not going to be able to do the job of limiting powers, no matter how smart are the people writing the document.
 

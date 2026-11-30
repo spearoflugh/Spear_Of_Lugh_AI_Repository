@@ -20,6 +20,15 @@
     <related_to>sol-063</related_to>
     <related_to>sol-068</related_to>
     <related_to>sol-089</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <links_to>sol-015</links_to>
+    <links_to>sol-023</links_to>
+    <links_to>sol-033</links_to>
+    <links_to>sol-051</links_to>
+    <links_to>sol-054</links_to>
+    <links_to>sol-063</links_to>
+    <links_to>sol-068</links_to>
+    <linked_from>sol-089</linked_from>
   </relations>
 
   <key_concepts>
@@ -68,7 +77,7 @@
 
 A week before the Iran war started, I published my first batch of predictions. We are now 100 days later and time as come to see how the past predictions held. The article can be read here:
 
-[Linked post: Predictions - First Batch]
+[Linked post: Predictions - First Batch → sol-051]
 
 Let’s first make a quick recap of the four predictions that I made.
 

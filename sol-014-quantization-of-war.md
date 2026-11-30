@@ -14,6 +14,15 @@
     <prerequisite>sol-002</prerequisite>
     <prerequisite>sol-006</prerequisite>
     <related_to>fib-007</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a030</related_to>
+    <related_to>sol-a060</related_to>
+    <related_to>sol-a094</related_to>
+    <related_to>sol-a111</related_to>
+    <related_to>sol-a124</related_to>
+    <links_to>sol-028</links_to>
+    <linked_from>sol-054</linked_from>
+    <linked_from>sol-a124</linked_from>
   </relations>
 
   <key_concepts>

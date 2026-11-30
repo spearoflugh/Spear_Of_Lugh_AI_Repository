@@ -18,6 +18,22 @@
     <related_to>sol-013</related_to>
     <related_to>sol-020</related_to>
     <related_to>sol-021</related_to>
+    <!-- V18: thematic links from archive files (related_to), hyperlinks in the text (links_to) and incoming hyperlinks (linked_from) -->
+    <related_to>sol-a005</related_to>
+    <related_to>sol-a014</related_to>
+    <related_to>sol-a072</related_to>
+    <related_to>sol-a077</related_to>
+    <related_to>sol-a079</related_to>
+    <related_to>sol-a121</related_to>
+    <related_to>sol-a131</related_to>
+    <links_to>sol-000f</links_to>
+    <links_to>sol-000p</links_to>
+    <linked_from>sol-031</linked_from>
+    <linked_from>sol-054b</linked_from>
+    <linked_from>sol-a072</linked_from>
+    <linked_from>sol-a077</linked_from>
+    <linked_from>sol-a079</linked_from>
+    <linked_from>sol-a121</linked_from>
   </relations>
 
   <key_concepts>
@@ -103,7 +119,7 @@ Those examples show how much the Rule of Law and the idea of due process are thi
 
 I have already touched on the subject of how new information technologies have changed how public opinion react to world events.
 
-[Linked post: The Swarm and the Sword]
+[Linked post: The Swarm and the Sword → sol-000f]
 
 It turns out that public opinons can be managed quite effectively. This was also the subject of a previous post few years ago in “The politics of the lightning rod” I proposed the idea that because there are so much ways to gather news (or not only from MSM) that it was ludicrous to try to control the narrative (e.g. by implanting agents on press rooms). The new way is to deflect the attention of the crowds. Trump was a master in it: building sentences with double reads polarizing the opposition on details while still delivering a message to his camps. But that was craftsmanship. Technique has evolved during COVID. It now looks like the administration, and big tech, have an equivalent of the death star. They can focus the attention of crowds on a very specific point for few instants. The mechanics of network will do the rest without thinking (not minimizing the impact of reach management and trends tuning by social media platforms). It is almost like there is a script something like “smearing_script.sh” to destroy particular individuals.
 
